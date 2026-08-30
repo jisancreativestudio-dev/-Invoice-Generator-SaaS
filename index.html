@@ -1,0 +1,2557 @@
+html
+<!DOCTYPE html>
+<html lang="bn" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>বাংলা ইনভয়েস — ফ্রি প্রফেশনাল Invoice Generator SaaS</title>
+    <meta name="title" content="বাংলা ইনভয়েস — ফ্রি প্রফেশনাল Invoice Generator SaaS">
+    <meta name="description" content="বাংলায় সহজে প্রফেশনাল ইনভয়েস তৈরি করুন। PDF ডাউনলোড, customer management, payment tracking এবং mobile-friendly invoice generator। ফ্রিল্যান্সার ও ছোট ব্যবসার জন্য সেরা টুল।">
+    <meta name="keywords" content="Invoice Generator, Invoice Maker, বাংলা Invoice Generator, Invoice তৈরি, Professional Invoice, Free Invoice Generator, PDF Invoice, বাংলাদেশ Invoice Generator, Business Invoice, Freelancer Invoice">
+    <meta name="author" content="Bangla Invoice">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Bengali">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="canonical" href="https://example.com/">
+
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com/">
+    <meta property="og:title" content="বাংলা ইনভয়েস — সহজে তৈরি করুন প্রফেশনাল ইনভয়েস">
+    <meta property="og:description" content="আপনার ব্যবসার জন্য দ্রুত, নিরাপদ ও সুন্দর ইনভয়েস তৈরি করুন। PDF ডাউনলোড ও কাস্টমার ট্র্যাকিং সুবিধা সহ।">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Twitter Meta Tags -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://example.com/">
+    <meta property="twitter:title" content="বাংলা ইনভয়েস — ফ্রি প্রফেশনাল Invoice Generator">
+    <meta property="twitter:description" content="বাংলায় সহজে প্রফেশনাল ইনভয়েস তৈরি করুন কয়েক মিনিটে।">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Google Fonts: Noto Sans Bengali -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#2563eb',
+                            600: '#1d4ed8',
+                            700: '#1e40af',
+                            900: '#0f172a'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans Bengali"', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- html2pdf.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- JSON-LD Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://example.com/#webapp",
+          "url": "https://example.com",
+          "name": "বাংলা ইনভয়েস (Bangla Invoice)",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript. Requires HTML5.",
+          "description": "সহজে তৈরি করুন প্রফেশনাল ইনভয়েস। আপনার ব্যবসার জন্য দ্রুত, নিরাপদ ও সুন্দর ইনভয়েস তৈরি করুন।",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "BDT"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://example.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Invoice কী?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ইনভয়েস হলো বিক্রেতা কর্তৃক ক্রেতাকে প্রদানকৃত পণ্য বা সেবার বিবরণী এবং বকেয়া বিলের লিখিত প্রমাণপত্র।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "কীভাবে invoice তৈরি করব?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "বাংলা ইনভয়েসে প্রবেশ করে 'নতুন ইনভয়েস' বাটনে ক্লিক করুন, আপনার ব্যবসার তথ্য ও কাস্টমারের তথ্য দিন, আইটেম যোগ করুন এবং সরাসরি PDF ডাউনলোড বা প্রিন্ট করুন।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "আমার invoice data কোথায় সংরক্ষিত হয়?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "আপনার সমস্ত তথ্য আপনার ব্রাউজারের LocalStorage-এ সুরক্ষিতভাবে সংরক্ষিত থাকে। আপনার কোনো তথ্য আমাদের সার্ভারে সংরক্ষিত হয় না।"
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(0,0,0,0.02);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 999px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #334155;
+        }
+
+        /* Print Specific CSS */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printable-invoice-area, #printable-invoice-area * {
+                visibility: visible;
+            }
+            #printable-invoice-area {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+                background: white !important;
+                color: black !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+
+        /* Invoice Preview Paper Ratio */
+        .invoice-paper {
+            width: 100%;
+            min-height: 297mm;
+            background: #ffffff;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+            transition: all 0.2s ease;
+        }
+
+        /* Accent Color Classes */
+        .accent-navy { --accent-color: #0f172a; --accent-bg: #f1f5f9; }
+        .accent-blue { --accent-color: #2563eb; --accent-bg: #eff6ff; }
+        .accent-green { --accent-color: #059669; --accent-bg: #ecfdf5; }
+        .accent-purple { --accent-color: #7c3aed; --accent-bg: #f5f3ff; }
+        .accent-black { --accent-color: #18181b; --accent-bg: #f4f4f5; }
+        .accent-teal { --accent-color: #0d9488; --accent-bg: #f0fdfa; }
+
+        .dynamic-accent-text { color: var(--accent-color); }
+        .dynamic-accent-bg { background-color: var(--accent-color); }
+        .dynamic-accent-soft { background-color: var(--accent-bg); }
+        .dynamic-accent-border { border-color: var(--accent-color); }
+
+        /* Smooth tab transition */
+        .view-section {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.2s ease-in-out;
+        }
+        .view-section.active {
+            display: block;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 min-h-screen flex flex-col antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- TOP GLOBAL NAVBAR -->
+    <header class="no-print sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                
+                <!-- Logo & Brand -->
+                <div class="flex items-center space-x-3 space-x-reverse cursor-pointer" onclick="navigateTo('landing')">
+                    <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center text-white shadow-md shadow-brand-500/20">
+                        <i data-lucide="receipt-text" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl font-bold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
+                            বাংলা ইনভয়েস
+                            <span class="text-[10px] bg-brand-100 dark:bg-brand-900/60 text-brand-700 dark:text-brand-300 font-medium px-2 py-0.5 rounded-full border border-brand-200 dark:border-brand-800">ডেমো মোড</span>
+                        </span>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 hidden sm:block">সহজে তৈরি করুন প্রফেশনাল ইনভয়েস</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Tabs (When inside SaaS App) -->
+                <nav id="top-nav-links" class="hidden md:flex items-center space-x-1 space-x-reverse font-medium text-sm text-slate-600 dark:text-slate-300">
+                    <button onclick="navigateTo('landing')" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition">হোম</button>
+                    <button onclick="navigateTo('dashboard')" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition">ড্যাশবোর্ড</button>
+                    <button onclick="navigateTo('invoices')" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition">ইনভয়েস সমূহ</button>
+                    <button onclick="navigateTo('customers')" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition">কাস্টমার</button>
+                    <button onclick="navigateTo('products')" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition">পণ্য/সেবা</button>
+                </nav>
+
+                <!-- Header Actions -->
+                <div class="flex items-center space-x-2 space-x-reverse">
+                    
+                    <!-- Command Palette Button -->
+                    <button onclick="toggleCommandPalette()" class="hidden lg:flex items-center text-xs text-slate-400 bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-slate-300 transition">
+                        <i data-lucide="search" class="w-3.5 h-3.5 mr-2"></i>
+                        <span>খুঁজুন...</span>
+                        <kbd class="ml-3 font-mono bg-white dark:bg-slate-700 text-slate-500 dark:text-slate-300 px-1.5 py-0.5 rounded border border-slate-200 dark:border-slate-600 text-[10px]">Ctrl K</kbd>
+                    </button>
+
+                    <!-- Dark Mode Toggle -->
+                    <button onclick="toggleDarkMode()" aria-label="Dark Mode Toggle" class="p-2 text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                        <i data-lucide="moon" class="w-5 h-5 dark:hidden"></i>
+                        <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                    </button>
+
+                    <!-- CTA Create Invoice Button -->
+                    <button onclick="createNewInvoice()" class="bg-brand-600 hover:bg-brand-700 text-white font-medium text-sm px-4 py-2 rounded-lg shadow-sm shadow-brand-500/30 flex items-center gap-1.5 transition active:scale-95">
+                        <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                        <span class="hidden sm:inline">নতুন ইনভয়েস</span>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button onclick="toggleMobileSidebar()" class="md:hidden p-2 text-slate-600 dark:text-slate-300 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE SIDEBAR OVERLAY -->
+    <div id="mobile-sidebar" class="no-print fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm hidden transition-opacity">
+        <div class="fixed inset-y-0 left-0 w-64 bg-white dark:bg-slate-900 p-5 shadow-2xl flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between mb-6 pb-4 border-b border-slate-200 dark:border-slate-800">
+                    <span class="font-bold text-lg text-slate-900 dark:text-white flex items-center gap-2">
+                        <i data-lucide="receipt-text" class="w-5 h-5 text-brand-600"></i> বাংলা ইনভয়েস
+                    </span>
+                    <button onclick="toggleMobileSidebar()" class="p-1 text-slate-400 hover:text-slate-600">
+                        <i data-lucide="x" class="w-5 h-5"></i>
+                    </button>
+                </div>
+                <nav class="space-y-1 font-medium text-slate-700 dark:text-slate-200">
+                    <a href="#" onclick="navigateTo('landing'); toggleMobileSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="home" class="w-4 h-4"></i> হোম (Landing)</a>
+                    <a href="#" onclick="navigateTo('dashboard'); toggleMobileSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="layout-dashboard" class="w-4 h-4"></i> ড্যাশবোর্ড</a>
+                    <a href="#" onclick="navigateTo('builder'); toggleMobileSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="plus-square" class="w-4 h-4"></i> ইনভয়েস বিল্ডার</a>
+                    <a href="#" onclick="navigateTo('invoices'); toggleMobileSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="file-text" class="w-4 h-4"></i> সব ইনভয়েস</a>
+                    <a href="#" onclick="navigateTo('customers'); toggleMobileSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="users" class="w-4 h-4"></i> কাস্টমার তালিকা</a>
+                    <a href="#" onclick="navigateTo('products'); toggleMobileSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="package" class="w-4 h-4"></i> পণ্য ও সেবা</a>
+                    <a href="#" onclick="navigateTo('payments'); toggleMobileSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="credit-card" class="w-4 h-4"></i> পেমেন্ট ট্র্যাকিং</a>
+                    <a href="#" onclick="navigateTo('analytics'); toggleMobileSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="bar-chart-3" class="w-4 h-4"></i> অ্যানালিটিক্স</a>
+                    <a href="#" onclick="navigateTo('templates'); toggleMobileSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="palette" class="w-4 h-4"></i> টেমপ্লেটসমূহ</a>
+                    <a href="#" onclick="navigateTo('settings'); toggleMobileSidebar()" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="settings" class="w-4 h-4"></i> সেটিংসে</a>
+                </nav>
+            </div>
+            <div class="pt-4 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400 text-center">
+                বাংলা ইনভয়েস v2.0 • Local Data Persistence
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN WRAPPER WITH SAAS SIDEBAR & VIEW CONTAINERS -->
+    <div class="flex-1 max-w-7xl w-full mx-auto flex">
+
+        <!-- DESKTOP SAAS SIDEBAR (Hidden on Landing Page) -->
+        <aside id="app-sidebar" class="no-print hidden md:block w-64 border-r border-slate-200 dark:border-slate-800 p-4 shrink-0 bg-white/50 dark:bg-slate-900/50">
+            <div class="sticky top-20 space-y-6">
+                <div>
+                    <span class="px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider">মেনু</span>
+                    <nav class="mt-2 space-y-1 font-medium text-sm">
+                        <button onclick="navigateTo('dashboard')" id="nav-item-dashboard" class="sidebar-btn w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                            <i data-lucide="layout-dashboard" class="w-4 h-4"></i> ড্যাশবোর্ড
+                        </button>
+                        <button onclick="navigateTo('builder')" id="nav-item-builder" class="sidebar-btn w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                            <i data-lucide="file-plus" class="w-4 h-4"></i> ইনভয়েস বিল্ডার
+                        </button>
+                        <button onclick="navigateTo('invoices')" id="nav-item-invoices" class="sidebar-btn w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                            <i data-lucide="receipt" class="w-4 h-4"></i> সব ইনভয়েস
+                        </button>
+                    </nav>
+                </div>
+
+                <div>
+                    <span class="px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider">ব্যবস্থাপনা</span>
+                    <nav class="mt-2 space-y-1 font-medium text-sm">
+                        <button onclick="navigateTo('customers')" id="nav-item-customers" class="sidebar-btn w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                            <i data-lucide="users" class="w-4 h-4"></i> কাস্টমার
+                        </button>
+                        <button onclick="navigateTo('products')" id="nav-item-products" class="sidebar-btn w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                            <i data-lucide="box" class="w-4 h-4"></i> পণ্য ও সেবা
+                        </button>
+                        <button onclick="navigateTo('payments')" id="nav-item-payments" class="sidebar-btn w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                            <i data-lucide="credit-card" class="w-4 h-4"></i> পেমেন্ট ট্র্যাকিং
+                        </button>
+                    </nav>
+                </div>
+
+                <div>
+                    <span class="px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider">কনফিগারেশন</span>
+                    <nav class="mt-2 space-y-1 font-medium text-sm">
+                        <button onclick="navigateTo('analytics')" id="nav-item-analytics" class="sidebar-btn w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                            <i data-lucide="bar-chart-2" class="w-4 h-4"></i> অ্যানালিটিক্স
+                        </button>
+                        <button onclick="navigateTo('templates')" id="nav-item-templates" class="sidebar-btn w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                            <i data-lucide="layout" class="w-4 h-4"></i> টেমপ্লেট
+                        </button>
+                        <button onclick="navigateTo('settings')" id="nav-item-settings" class="sidebar-btn w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                            <i data-lucide="settings" class="w-4 h-4"></i> সেটিংসে
+                        </button>
+                    </nav>
+                </div>
+
+                <!-- Quick Help Card -->
+                <div class="p-4 rounded-xl bg-brand-50 dark:bg-slate-800/80 border border-brand-100 dark:border-slate-700">
+                    <p class="text-xs font-semibold text-brand-900 dark:text-brand-300 mb-1">সহায়তা প্রয়োজন?</p>
+                    <p class="text-[11px] text-slate-600 dark:text-slate-400 mb-3">যেকোনো প্রশ্ন বা ফিডব্যাকের জন্য যোগাযোগ করুন।</p>
+                    <a href="#faq-section" onclick="navigateTo('landing')" class="inline-block text-xs font-medium text-brand-600 dark:text-brand-400 hover:underline">FAQ ও গাইড দেখুন →</a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN VIEW CONTENT AREA -->
+        <main class="flex-1 min-w-0 p-4 sm:p-6 lg:p-8">
+
+            <!-- ================= SECTION 1: LANDING PAGE ================= -->
+            <section id="sec-landing" class="view-section active space-y-16 py-4">
+                
+                <!-- Hero Section -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-50 dark:bg-slate-800 border border-brand-200 dark:border-slate-700 text-xs font-medium text-brand-700 dark:text-brand-300">
+                            <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+                            বাংলাদেশের সবচেয়ে সহজ ইনভয়েস মেকার
+                        </div>
+                        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+                            সহজে তৈরি করুন <span class="text-brand-600 dark:text-brand-400">প্রফেশনাল ইনভয়েস</span>
+                        </h1>
+                        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                            আপনার ব্যবসার জন্য দ্রুত, নিরাপদ ও সুন্দর ইনভয়েস তৈরি করুন কয়েক মিনিটেই। কোনো জটিলতা ছাড়া সরাসরি PDF ডাউনলোড করুন ও কাস্টমার ট্র্যাকিং পরিচালনা করুন।
+                        </p>
+                        <div class="flex flex-wrap gap-4 pt-2">
+                            <button onclick="createNewInvoice()" class="bg-brand-600 hover:bg-brand-700 text-white font-semibold px-6 py-3.5 rounded-xl shadow-lg shadow-brand-500/25 flex items-center gap-2 transition transform active:scale-95">
+                                <i data-lucide="file-plus" class="w-5 h-5"></i> ফ্রি ইনভয়েস তৈরি করুন
+                            </button>
+                            <button onclick="navigateTo('dashboard')" class="bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-semibold px-6 py-3.5 rounded-xl transition flex items-center gap-2">
+                                <i data-lucide="play-circle" class="w-5 h-5"></i> ডেমো ড্যাশবোর্ড দেখুন
+                            </button>
+                        </div>
+                        
+                        <!-- Trust badges -->
+                        <div class="pt-6 border-t border-slate-200 dark:border-slate-800 grid grid-cols-2 sm:grid-cols-3 gap-4 text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i> কোনো ক্রেডিট কার্ড লাগবে না</div>
+                            <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i> ১ সেকেন্ডে PDF ডাউনলোড</div>
+                            <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i> ১০০% ডেটা সিকিউর</div>
+                        </div>
+                    </div>
+
+                    <!-- Hero Preview Card -->
+                    <div class="relative">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-brand-500 to-indigo-500 rounded-2xl blur-lg opacity-25"></div>
+                        <div class="relative bg-white dark:bg-slate-800 rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-700 p-6 space-y-4">
+                            <div class="flex justify-between items-start border-b border-slate-100 dark:border-slate-700 pb-4">
+                                <div>
+                                    <h3 class="font-bold text-lg text-slate-900 dark:text-white">রহমান ট্রেডার্স</h3>
+                                    <p class="text-xs text-slate-500">ঢাকা, বাংলাদেশ</p>
+                                </div>
+                                <div class="text-right">
+                                    <span class="px-2.5 py-1 bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300 text-xs font-semibold rounded-full">PAID</span>
+                                    <p class="text-xs font-mono text-slate-500 mt-1">INV-2026-0001</p>
+                                </div>
+                            </div>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between py-1 text-slate-600 dark:text-slate-300">
+                                    <span>ওয়েবসাইট ডিজাইন সার্ভিস</span>
+                                    <span class="font-semibold">৳ ২৫,০০০.০০</span>
+                                </div>
+                                <div class="flex justify-between py-1 text-slate-600 dark:text-slate-300">
+                                    <span>এসইও ও কন্টেন্ট অপটিমাইজেশন</span>
+                                    <span class="font-semibold">৳ ১০,০০০.০০</span>
+                                </div>
+                            </div>
+                            <div class="border-t border-slate-100 dark:border-slate-700 pt-3 flex justify-between items-center font-bold text-slate-900 dark:text-white">
+                                <span>সর্বমোট মূল্য</span>
+                                <span class="text-lg text-brand-600 dark:text-brand-400">৳ ৩৫,০০০.০০</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Features Grid -->
+                <div class="space-y-8">
+                    <div class="text-center max-w-2xl mx-auto space-y-2">
+                        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">কেন ব্যবহার করবেন বাংলা ইনভয়েস?</h2>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">ছোট ব্যবসা, ফ্রিল্যান্সার ও অনলাইন শপগুলোর জন্য তৈরি বিশেষ ফিচারসমূহ।</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-3">
+                            <div class="w-12 h-12 rounded-xl bg-brand-50 dark:bg-brand-900/40 text-brand-600 dark:text-brand-300 flex items-center justify-center">
+                                <i data-lucide="zap" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-900 dark:text-white">দ্রুত ইনভয়েস তৈরি</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">কয়েকটি সাধারণ তথ্য ইনপুট দিয়েই এক ক্লিকে তৈরি করে ফেলুন ঝকঝকে প্রফেশনাল ইনভয়েস।</p>
+                        </div>
+
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-3">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-50 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-300 flex items-center justify-center">
+                                <i data-lucide="file-down" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-900 dark:text-white">সুন্দর PDF ও প্রিন্ট</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">আন্তর্জাতিক মানের প্রফেশনাল A4 সাইজ লেআউটে PDF ডাউনলোড করুন অথবা সরাসরি প্রিন্ট দিন।</p>
+                        </div>
+
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-3">
+                            <div class="w-12 h-12 rounded-xl bg-purple-50 dark:bg-purple-900/40 text-purple-600 dark:text-purple-300 flex items-center justify-center">
+                                <i data-lucide="users" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-900 dark:text-white">Customer Management</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">আপনার সমস্ত কাস্টমারদের তথ্য এবং তাদের বকেয়া বিলের হিসেব রাখুন এক জায়গায়।</p>
+                        </div>
+
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-3">
+                            <div class="w-12 h-12 rounded-xl bg-amber-50 dark:bg-amber-900/40 text-amber-600 dark:text-amber-300 flex items-center justify-center">
+                                <i data-lucide="pie-chart" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-900 dark:text-white">Payment Tracking</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Paid, Pending ও Overdue ইনভয়েস আলাদা ট্র্যাক করে ব্যবসার ক্যাশফ্লো সচল রাখুন।</p>
+                        </div>
+
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-3">
+                            <div class="w-12 h-12 rounded-xl bg-rose-50 dark:bg-rose-900/40 text-rose-600 dark:text-rose-300 flex items-center justify-center">
+                                <i data-lucide="palette" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-900 dark:text-white">Multiple Templates</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Classic, Modern, Minimal সহ ৫টি প্রফেশনাল ডিজাইন ও কাস্টম কালার নির্বাচন করুন।</p>
+                        </div>
+
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-3">
+                            <div class="w-12 h-12 rounded-xl bg-sky-50 dark:bg-sky-900/40 text-sky-600 dark:text-sky-300 flex items-center justify-center">
+                                <i data-lucide="smartphone" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-900 dark:text-white">Mobile Friendly</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">স্মার্টফোন বা ট্যাবলেট থেকে খুব সহজেই যেকোনো স্থান থেকে ইনভয়েস তৈরি করতে পারবেন।</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <div id="faq-section" class="max-w-3xl mx-auto space-y-6 pt-6">
+                    <div class="text-center space-y-2">
+                        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">সাধারণ জিজ্ঞাসা (FAQ)</h2>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">বাংলা ইনভয়েস ব্যবহারের যাবতীয় সচরাচর প্রশ্ন</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <details class="group bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                            <summary class="font-semibold text-slate-900 dark:text-white cursor-pointer flex justify-between items-center">
+                                <span>Invoice কী এবং কেন প্রয়োজন?</span>
+                                <i data-lucide="chevron-down" class="w-4 h-4 transition group-open:rotate-180"></i>
+                            </summary>
+                            <p class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                ইনভয়েস হলো বিক্রেতা কর্তৃক ক্রেতাকে দেওয়া একটি পেমেন্ট রিকোয়েস্ট দলিল। এতে বিক্রিত পণ্য বা সেবার বিবরণ, পরিমাণ, মূল্য এবং পরিশোধের সময়সীমা উল্লেখ থাকে। পেশাদারিত্ব বজায় রাখতে এটি অত্যন্ত প্রয়োজনীয়।
+                            </p>
+                        </details>
+
+                        <details class="group bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                            <summary class="font-semibold text-slate-900 dark:text-white cursor-pointer flex justify-between items-center">
+                                <span>আমার ডাটা কোথায় সংরক্ষিত হবে?</span>
+                                <i data-lucide="chevron-down" class="w-4 h-4 transition group-open:rotate-180"></i>
+                            </summary>
+                            <p class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                আপনার সমস্ত তথ্য সম্পূর্ণ নিরাপদভাবে আপনার নিজ ব্রাউজারের LocalStorage-এ সংরক্ষিত থাকে। আপনি চাইলে যেকোনো সময় সেটি JSON ফাইলে এক্সপোর্ট বা ব্যাকআপ করে রাখতে পারেন।
+                            </p>
+                        </details>
+
+                        <details class="group bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                            <summary class="font-semibold text-slate-900 dark:text-white cursor-pointer flex justify-between items-center">
+                                <span>মোবাইল থেকে কি PDF ডাউনলোড করা যাবে?</span>
+                                <i data-lucide="chevron-down" class="w-4 h-4 transition group-open:rotate-180"></i>
+                            </summary>
+                            <p class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                হ্যাঁ, মোবাইল, ট্যাবলেট এবং কম্পিউটার যেকোনো ডিভাইসের ব্রাউজার থেকে সরাসরি উচ্চমানের A4 PDF ইনভয়েস তৈরি ও ডাউনলোড করা সম্ভব।
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <footer class="pt-12 border-t border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-sm">
+                    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                        <div>
+                            <div class="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
+                                <i data-lucide="receipt-text" class="w-5 h-5 text-brand-600"></i> বাংলা ইনভয়েস
+                            </div>
+                            <p class="text-xs text-slate-500 mt-1">ছোট ব্যবসা ও ফ্রিল্যান্সারদের জন্য সহজ ও প্রফেশনাল ইনভয়েস তৈরি করার সমাধান।</p>
+                        </div>
+                        <div class="flex gap-6 text-xs font-medium">
+                            <button onclick="navigateTo('landing')" class="hover:underline">Home</button>
+                            <button onclick="navigateTo('dashboard')" class="hover:underline">Dashboard</button>
+                            <button onclick="navigateTo('invoices')" class="hover:underline">Invoices</button>
+                            <button onclick="navigateTo('settings')" class="hover:underline">Settings</button>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-800/60 text-center text-xs text-slate-400">
+                        © 2026 বাংলা ইনভয়েস (Bangla Invoice SaaS). সর্বস্বত্ব সংরক্ষিত।
+                    </div>
+                </footer>
+            </section>
+
+
+            <!-- ================= SECTION 2: DASHBOARD ================= -->
+            <section id="sec-dashboard" class="view-section space-y-6">
+                <!-- Welcome Banner -->
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 bg-gradient-to-r from-slate-900 to-slate-800 text-white p-6 rounded-2xl shadow-sm">
+                    <div>
+                        <h1 class="text-2xl font-bold flex items-center gap-2">স্বাগতম 👋</h1>
+                        <p class="text-slate-300 text-sm mt-1">আজ আপনার ব্যবসার ইনভয়েস পরিস্থিতি ও আর্থিক হিসাব একনজরে দেখুন।</p>
+                    </div>
+                    <button onclick="createNewInvoice()" class="bg-brand-600 hover:bg-brand-500 text-white font-medium text-sm px-4 py-2.5 rounded-xl flex items-center gap-2 shadow transition">
+                        <i data-lucide="plus" class="w-4 h-4"></i> নতুন ইনভয়েস তৈরি করুন
+                    </button>
+                </div>
+
+                <!-- Key Metrics Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-2">
+                        <div class="flex justify-between items-center text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <span>মোট ইনভয়েস</span>
+                            <i data-lucide="files" class="w-4 h-4 text-brand-500"></i>
+                        </div>
+                        <div class="text-2xl font-extrabold text-slate-900 dark:text-white" id="dash-stat-total-count">0</div>
+                        <p class="text-xs text-slate-400">সর্বমোট ইস্যুকৃত</p>
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-2">
+                        <div class="flex justify-between items-center text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <span>মোট বিল</span>
+                            <i data-lucide="banknote" class="w-4 h-4 text-indigo-500"></i>
+                        </div>
+                        <div class="text-2xl font-extrabold text-slate-900 dark:text-white" id="dash-stat-total-amount">৳ 0.00</div>
+                        <p class="text-xs text-slate-400">ইস্যুকৃত মোট অংক</p>
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-2">
+                        <div class="flex justify-between items-center text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <span>পরিশোধিত</span>
+                            <i data-lucide="check-circle" class="w-4 h-4 text-emerald-500"></i>
+                        </div>
+                        <div class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400" id="dash-stat-paid-amount">৳ 0.00</div>
+                        <p class="text-xs text-emerald-600/80 dark:text-emerald-400/80 font-medium" id="dash-stat-paid-count">0টি ইনভয়েস</p>
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-2">
+                        <div class="flex justify-between items-center text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <span>বকেয়া</span>
+                            <i data-lucide="clock" class="w-4 h-4 text-amber-500"></i>
+                        </div>
+                        <div class="text-2xl font-extrabold text-amber-600 dark:text-amber-400" id="dash-stat-due-amount">৳ 0.00</div>
+                        <p class="text-xs text-amber-600/80 dark:text-amber-400/80 font-medium" id="dash-stat-due-count">0টি ইনভয়েস</p>
+                    </div>
+                </div>
+
+                <!-- Revenue Chart & Status Breakdown -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <div class="lg:col-span-2 bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-slate-900 dark:text-white text-base">রেভিনিউ চার্ট (Revenue Overview)</h3>
+                            <span class="text-xs text-slate-400">চলতি বছর</span>
+                        </div>
+                        <div class="h-64 relative">
+                            <canvas id="revenueChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-slate-900 dark:text-white text-base mb-4">স্ট্যাটাস অনুযায়ী বিভাজন</h3>
+                            <div class="space-y-3" id="dash-status-breakdown">
+                                <!-- Dynamic status bars -->
+                            </div>
+                        </div>
+                        <button onclick="navigateTo('invoices')" class="w-full mt-4 text-center text-xs font-semibold text-brand-600 dark:text-brand-400 hover:underline">
+                            সব ইনভয়েস দেখুন →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recent Invoices Table -->
+                <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                    <div class="p-5 border-b border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                        <h3 class="font-bold text-slate-900 dark:text-white text-base">সাম্প্রতিক ইনভয়েস</h3>
+                        <button onclick="navigateTo('invoices')" class="text-xs font-medium text-brand-600 dark:text-brand-400 hover:underline">সবগুলো দেখুন</button>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-slate-50 dark:bg-slate-900/50 text-slate-500 dark:text-slate-400 font-semibold text-xs uppercase tracking-wider border-b border-slate-200 dark:border-slate-700">
+                                    <th class="p-3.5 pl-5">নম্বর</th>
+                                    <th class="p-3.5">কাস্টমার</th>
+                                    <th class="p-3.5">তারিখ</th>
+                                    <th class="p-3.5">পরিমাণ</th>
+                                    <th class="p-3.5">স্ট্যাটাস</th>
+                                    <th class="p-3.5 text-right pr-5">অ্যাকশন</th>
+                                </tr>
+                            </thead>
+                            <tbody id="dash-recent-table-body" class="divide-y divide-slate-200 dark:divide-slate-700">
+                                <!-- Dynamic rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ================= SECTION 3: INVOICE BUILDER ================= -->
+            <section id="sec-builder" class="view-section space-y-6">
+                <!-- Action Bar -->
+                <div class="no-print flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                    <div>
+                        <h1 class="text-xl font-bold text-slate-900 dark:text-white" id="builder-title-heading">নতুন ইনভয়েস তৈরি করুন</h1>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">তথ্য দিন এবং ডানপাশে রিয়েল-টাইম প্রিভিউ দেখুন।</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button onclick="saveCurrentInvoice()" class="bg-brand-600 hover:bg-brand-700 text-white font-medium text-xs px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow transition">
+                            <i data-lucide="save" class="w-4 h-4"></i> সংরক্ষণ করুন
+                        </button>
+                        <button onclick="downloadPDF()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-xs px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow transition">
+                            <i data-lucide="download" class="w-4 h-4"></i> PDF ডাউনলোড
+                        </button>
+                        <button onclick="window.print()" class="bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 font-medium text-xs px-3.5 py-2 rounded-lg flex items-center gap-1.5 transition">
+                            <i data-lucide="printer" class="w-4 h-4"></i> প্রিন্ট
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Two Column Grid: Form (Left) & Preview (Right) -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    
+                    <!-- Left Column: Invoice Form -->
+                    <div class="no-print lg:col-span-6 space-y-6">
+                        
+                        <!-- Invoice Meta Fields -->
+                        <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                            <h3 class="font-bold text-slate-900 dark:text-white text-sm border-b pb-2 border-slate-100 dark:border-slate-700 flex items-center gap-2">
+                                <i data-lucide="info" class="w-4 h-4 text-brand-500"></i> ইনভয়েস প্রাথমিক তথ্য
+                            </h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ইনভয়েস নম্বর *</label>
+                                    <input type="text" id="field-inv-number" oninput="updateLivePreview()" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ইনভয়েস তারিখ *</label>
+                                    <input type="date" id="field-inv-date" onchange="updateLivePreview()" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">পরিশোধের শেষ তারিখ (Due Date)</label>
+                                    <input type="date" id="field-inv-duedate" onchange="updateLivePreview()" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">কারেন্সি (Currency)</label>
+                                    <select id="field-inv-currency" onchange="updateLivePreview()" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                        <option value="BDT">BDT (৳ - বাংলাদেশি টাকা)</option>
+                                        <option value="USD">USD ($ - US Dollar)</option>
+                                        <option value="EUR">EUR (€ - Euro)</option>
+                                        <option value="GBP">GBP (£ - British Pound)</option>
+                                        <option value="INR">INR (₹ - Indian Rupee)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Business Info Fields -->
+                        <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                            <h3 class="font-bold text-slate-900 dark:text-white text-sm border-b pb-2 border-slate-100 dark:border-slate-700 flex items-center gap-2">
+                                <i data-lucide="building-2" class="w-4 h-4 text-brand-500"></i> আপনার ব্যবসার তথ্য
+                            </h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                                <div class="sm:col-span-2">
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ব্যবসার নাম *</label>
+                                    <input type="text" id="field-biz-name" oninput="updateLivePreview()" placeholder="আপনার কোম্পানির নাম" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ইমেইল</label>
+                                    <input type="email" id="field-biz-email" oninput="updateLivePreview()" placeholder="info@company.com" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ফোন নম্বর</label>
+                                    <input type="text" id="field-biz-phone" oninput="updateLivePreview()" placeholder="+৮৮০ ১৭০০০০০০০" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ঠিকানা</label>
+                                    <input type="text" id="field-biz-address" oninput="updateLivePreview()" placeholder="ঠিকানা, শহর, বাংলাদেশ" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">VAT / Tax ID</label>
+                                    <input type="text" id="field-biz-taxid" oninput="updateLivePreview()" placeholder="BIN-12345678" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">লোগো আপলোড</label>
+                                    <input type="file" id="field-biz-logo-file" accept="image/*" onchange="handleLogoUpload(this)" class="w-full text-xs text-slate-500 file:mr-2 file:py-1 py-1 file:px-2 file:rounded-md file:border-0 file:text-xs file:font-semibold file:bg-brand-50 file:text-brand-700 hover:file:bg-brand-100">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Customer Info Fields -->
+                        <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                            <div class="flex justify-between items-center border-b pb-2 border-slate-100 dark:border-slate-700">
+                                <h3 class="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-2">
+                                    <i data-lucide="user" class="w-4 h-4 text-brand-500"></i> কাস্টমারের তথ্য (Bill To)
+                                </h3>
+                                <select id="select-existing-customer" onchange="populateCustomerFields(this.value)" class="text-xs bg-slate-100 dark:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded px-2 py-1">
+                                    <option value="">-- সেভ করা কাস্টমার সিলেক্ট করুন --</option>
+                                </select>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">কাস্টমার / কোম্পানির নাম *</label>
+                                    <input type="text" id="field-cust-name" oninput="updateLivePreview()" placeholder="যেমন: আব্দুর রহমান" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ইমেইল</label>
+                                    <input type="email" id="field-cust-email" oninput="updateLivePreview()" placeholder="client@example.com" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ফোন</label>
+                                    <input type="text" id="field-cust-phone" oninput="updateLivePreview()" placeholder="+৮৮০ ১৮০০০০০০০" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ঠিকানা</label>
+                                    <input type="text" id="field-cust-address" oninput="updateLivePreview()" placeholder="কাস্টমারের ঠিকানা" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dynamic Invoice Items -->
+                        <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                            <div class="flex justify-between items-center border-b pb-2 border-slate-100 dark:border-slate-700">
+                                <h3 class="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-2">
+                                    <i data-lucide="list" class="w-4 h-4 text-brand-500"></i> আইটেম ও সেবার তালিকা
+                                </h3>
+                                <button type="button" onclick="addInvoiceItemRow()" class="text-xs bg-brand-50 dark:bg-brand-900/40 text-brand-600 dark:text-brand-300 px-3 py-1.5 rounded-md font-medium hover:bg-brand-100 transition flex items-center gap-1">
+                                    <i data-lucide="plus" class="w-3.5 h-3.5"></i> + আইটেম যোগ করুন
+                                </button>
+                            </div>
+
+                            <div id="items-container" class="space-y-3">
+                                <!-- Dynamic Item Rows Rendered Here -->
+                            </div>
+                        </div>
+
+                        <!-- Calculation & Status Controls -->
+                        <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                            <h3 class="font-bold text-slate-900 dark:text-white text-sm border-b pb-2 border-slate-100 dark:border-slate-700">ট্যাক্স, ডিসকাউন্ট ও পেমেন্ট</h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ডিসকাউন্ট (৳)</label>
+                                    <input type="number" id="field-inv-discount" value="0" min="0" oninput="updateLivePreview()" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ট্যাক্স / VAT (%)</label>
+                                    <input type="number" id="field-inv-taxrate" value="0" min="0" max="100" oninput="updateLivePreview()" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">পরিশোধিত অংক (Paid Amount)</label>
+                                    <input type="number" id="field-inv-paid" value="0" min="0" oninput="updateLivePreview()" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs pt-2">
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ইনভয়েস স্ট্যাটাস</label>
+                                    <select id="field-inv-status" onchange="updateLivePreview()" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                        <option value="Paid">Paid (পরিশোধিত)</option>
+                                        <option value="Pending" selected>Pending (অপেক্ষমান)</option>
+                                        <option value="Overdue">Overdue (বকেয়া)</option>
+                                        <option value="Draft">Draft (খসড়া)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">পেমেন্ট মেথড বিবরণী</label>
+                                    <input type="text" id="field-inv-paymentinfo" oninput="updateLivePreview()" placeholder="যেমন: বিকাশ: 01700000000, ডাচ-বাংলা ব্যাংক A/C: 12345" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Notes & Terms -->
+                        <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                            <h3 class="font-bold text-slate-900 dark:text-white text-sm border-b pb-2 border-slate-100 dark:border-slate-700">নোটস ও শর্তাবলী</h3>
+                            <div class="space-y-3 text-xs">
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">বিশেষ নোট</label>
+                                    <textarea id="field-inv-notes" oninput="updateLivePreview()" rows="2" placeholder="ধন্যবাদ আমাদের সাথে ব্যবসা করার জন্য।" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none"></textarea>
+                                </div>
+                                <div>
+                                    <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">শর্তাবলী (Terms & Conditions)</label>
+                                    <textarea id="field-inv-terms" oninput="updateLivePreview()" rows="2" placeholder="১. পেমেন্ট ৭ দিনের মধ্যে পরিশোধযোগ্য।" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none"></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Right Column: Live Interactive A4 Preview Paper -->
+                    <div class="lg:col-span-6 space-y-4">
+                        
+                        <!-- Template Style Selector Toolbar -->
+                        <div class="no-print bg-white dark:bg-slate-800 p-3 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-3 text-xs">
+                            <div class="flex items-center gap-2">
+                                <span class="font-semibold text-slate-700 dark:text-slate-300">টেমপ্লেট:</span>
+                                <select id="builder-template-select" onchange="changeTemplate(this.value)" class="bg-slate-100 dark:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded px-2.5 py-1">
+                                    <option value="classic">Classic</option>
+                                    <option value="modern">Modern</option>
+                                    <option value="minimal">Minimal</option>
+                                    <option value="corporate">Corporate</option>
+                                    <option value="elegant">Elegant</option>
+                                </select>
+                            </div>
+
+                            <div class="flex items-center gap-2">
+                                <span class="font-semibold text-slate-700 dark:text-slate-300">কালার:</span>
+                                <div class="flex gap-1.5">
+                                    <button onclick="changeAccentColor('accent-navy')" class="w-5 h-5 rounded-full bg-slate-900 ring-1 ring-offset-1 ring-slate-400"></button>
+                                    <button onclick="changeAccentColor('accent-blue')" class="w-5 h-5 rounded-full bg-blue-600 ring-1 ring-offset-1 ring-blue-400"></button>
+                                    <button onclick="changeAccentColor('accent-green')" class="w-5 h-5 rounded-full bg-emerald-600 ring-1 ring-offset-1 ring-emerald-400"></button>
+                                    <button onclick="changeAccentColor('accent-purple')" class="w-5 h-5 rounded-full bg-purple-600 ring-1 ring-offset-1 ring-purple-400"></button>
+                                    <button onclick="changeAccentColor('accent-teal')" class="w-5 h-5 rounded-full bg-teal-600 ring-1 ring-offset-1 ring-teal-400"></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Printable Preview Sheet Wrapper -->
+                        <div class="overflow-x-auto pb-4">
+                            <div id="printable-invoice-area" class="invoice-paper accent-navy p-8 sm:p-10 rounded-2xl border border-slate-200 text-slate-900 text-sm mx-auto max-w-[800px]">
+                                <!-- Dynamic Rendered Live Preview Content -->
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- ================= SECTION 4: INVOICES LIST ================= -->
+            <section id="sec-invoices" class="view-section space-y-6">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                    <div>
+                        <h1 class="text-2xl font-bold text-slate-900 dark:text-white">সব ইনভয়েস</h1>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">আপনার সংরক্ষিত সমস্ত ইনভয়েসের তালিকা ও ফিল্টারিং</p>
+                    </div>
+                    <button onclick="createNewInvoice()" class="bg-brand-600 hover:bg-brand-700 text-white font-medium text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 shadow">
+                        <i data-lucide="plus" class="w-4 h-4"></i> নতুন ইনভয়েস
+                    </button>
+                </div>
+
+                <!-- Search & Filters -->
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col md:flex-row gap-4 justify-between items-center text-xs">
+                    <div class="relative w-full md:w-80">
+                        <i data-lucide="search" class="w-4 h-4 absolute left-3 top-2.5 text-slate-400"></i>
+                        <input type="text" id="invoice-search-input" oninput="renderInvoicesListTable()" placeholder="ইনভয়েস, customer বা নম্বর খুঁজুন..." class="w-full pl-9 pr-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                    </div>
+
+                    <div class="flex flex-wrap gap-1.5 w-full md:w-auto" id="invoice-filter-tabs">
+                        <button onclick="setInvoiceFilter('All')" class="inv-filter-btn px-3 py-1.5 rounded-lg bg-brand-600 text-white font-medium">সব</button>
+                        <button onclick="setInvoiceFilter('Paid')" class="inv-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300">Paid</button>
+                        <button onclick="setInvoiceFilter('Pending')" class="inv-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300">Pending</button>
+                        <button onclick="setInvoiceFilter('Overdue')" class="inv-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300">Overdue</button>
+                        <button onclick="setInvoiceFilter('Draft')" class="inv-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300">Draft</button>
+                    </div>
+                </div>
+
+                <!-- Table -->
+                <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-slate-50 dark:bg-slate-900/50 text-slate-500 dark:text-slate-400 font-semibold text-xs uppercase tracking-wider border-b border-slate-200 dark:border-slate-700">
+                                    <th class="p-3.5 pl-5">ইনভয়েস নং</th>
+                                    <th class="p-3.5">কাস্টমার</th>
+                                    <th class="p-3.5">তারিখ</th>
+                                    <th class="p-3.5">বকেয়া তারিখ</th>
+                                    <th class="p-3.5">মূল্য</th>
+                                    <th class="p-3.5">স্ট্যাটাস</th>
+                                    <th class="p-3.5 text-right pr-5">অ্যাকশন</th>
+                                </tr>
+                            </thead>
+                            <tbody id="invoices-list-table-body" class="divide-y divide-slate-200 dark:divide-slate-700">
+                                <!-- Dynamic Invoice Rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ================= SECTION 5: CUSTOMERS ================= -->
+            <section id="sec-customers" class="view-section space-y-6">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h1 class="text-2xl font-bold text-slate-900 dark:text-white">কাস্টমার তালিকা</h1>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">আপনার সংরক্ষিত কাস্টমার ও তাদের অ্যাকাউন্টের বিবরণ</p>
+                    </div>
+                    <button onclick="openCustomerModal()" class="bg-brand-600 hover:bg-brand-700 text-white font-medium text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 shadow">
+                        <i data-lucide="user-plus" class="w-4 h-4"></i> নতুন কাস্টমার
+                    </button>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+                    <input type="text" id="customer-search-input" oninput="renderCustomersTable()" placeholder="কাস্টমারের নাম বা ইমেইল দিয়ে খুঁজুন..." class="w-full max-w-sm px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 text-xs dark:text-white focus:ring-2 focus:ring-brand-500 outline-none">
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-slate-50 dark:bg-slate-900/50 text-slate-500 dark:text-slate-400 font-semibold text-xs uppercase tracking-wider border-b border-slate-200 dark:border-slate-700">
+                                    <th class="p-3.5 pl-5">নাম</th>
+                                    <th class="p-3.5">কোম্পানি</th>
+                                    <th class="p-3.5">যোগাযোগ</th>
+                                    <th class="p-3.5">মোট ইনভয়েসড</th>
+                                    <th class="p-3.5 text-right pr-5">অ্যাকশন</th>
+                                </tr>
+                            </thead>
+                            <tbody id="customers-table-body" class="divide-y divide-slate-200 dark:divide-slate-700">
+                                <!-- Dynamic Customer Rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ================= SECTION 6: PRODUCTS / SERVICES ================= -->
+            <section id="sec-products" class="view-section space-y-6">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h1 class="text-2xl font-bold text-slate-900 dark:text-white">পণ্য ও সেবা (Products & Services)</h1>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">বারবার ব্যবহৃত প্রোডাক্ট বা সার্ভিসের রেট লিস্ট সেটআপ করুন</p>
+                    </div>
+                    <button onclick="openProductModal()" class="bg-brand-600 hover:bg-brand-700 text-white font-medium text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 shadow">
+                        <i data-lucide="package-plus" class="w-4 h-4"></i> নতুন আইটেম যোগ করুন
+                    </button>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-slate-50 dark:bg-slate-900/50 text-slate-500 dark:text-slate-400 font-semibold text-xs uppercase tracking-wider border-b border-slate-200 dark:border-slate-700">
+                                    <th class="p-3.5 pl-5">আইটেমের নাম</th>
+                                    <th class="p-3.5">বিবরণ</th>
+                                    <th class="p-3.5">ইউনিট</th>
+                                    <th class="p-3.5">ডিফল্ট মূল্য</th>
+                                    <th class="p-3.5 text-right pr-5">অ্যাকশন</th>
+                                </tr>
+                            </thead>
+                            <tbody id="products-table-body" class="divide-y divide-slate-200 dark:divide-slate-700">
+                                <!-- Dynamic Product Rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ================= SECTION 7: PAYMENTS ================= -->
+            <section id="sec-payments" class="view-section space-y-6">
+                <div>
+                    <h1 class="text-2xl font-bold text-slate-900 dark:text-white">পেমেন্ট ট্র্যাকিং (Payment History)</h1>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">আপনার সমস্ত পেমেন্ট সংগ্রহের হিসাব ও হিস্ট্রি</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="bg-emerald-50 dark:bg-emerald-950/40 p-4 rounded-xl border border-emerald-200 dark:border-emerald-800">
+                        <p class="text-xs text-emerald-700 dark:text-emerald-400 font-medium">মোট সংগৃহীত পেমেন্ট</p>
+                        <p class="text-2xl font-bold text-emerald-800 dark:text-emerald-300 mt-1" id="payment-total-received">৳ 0.00</p>
+                    </div>
+                    <div class="bg-amber-50 dark:bg-amber-950/40 p-4 rounded-xl border border-amber-200 dark:border-amber-800">
+                        <p class="text-xs text-amber-700 dark:text-amber-400 font-medium">পেন্ডিং বকেয়া</p>
+                        <p class="text-2xl font-bold text-amber-800 dark:text-amber-300 mt-1" id="payment-total-pending">৳ 0.00</p>
+                    </div>
+                    <div class="bg-rose-50 dark:bg-rose-950/40 p-4 rounded-xl border border-rose-200 dark:border-rose-800">
+                        <p class="text-xs text-rose-700 dark:text-rose-400 font-medium">ওভারডিউ (Overdue)</p>
+                        <p class="text-2xl font-bold text-rose-800 dark:text-rose-300 mt-1" id="payment-total-overdue">৳ 0.00</p>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                    <div class="p-4 border-b border-slate-200 dark:border-slate-700 font-bold text-sm">
+                        পেমেন্ট লগ হিস্ট্রি
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-slate-50 dark:bg-slate-900/50 text-slate-500 dark:text-slate-400 font-semibold text-xs uppercase border-b border-slate-200 dark:border-slate-700">
+                                    <th class="p-3.5 pl-5">ইনভয়েস</th>
+                                    <th class="p-3.5">কাস্টমার</th>
+                                    <th class="p-3.5">তারিখ</th>
+                                    <th class="p-3.5">পেমেন্ট মেথড</th>
+                                    <th class="p-3.5">পরিমাণ</th>
+                                    <th class="p-3.5 text-right pr-5">স্ট্যাটাস</th>
+                                </tr>
+                            </thead>
+                            <tbody id="payments-table-body" class="divide-y divide-slate-200 dark:divide-slate-700">
+                                <!-- Dynamic Payment Rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ================= SECTION 8: ANALYTICS ================= -->
+            <section id="sec-analytics" class="view-section space-y-6">
+                <div>
+                    <h1 class="text-2xl font-bold text-slate-900 dark:text-white">অ্যানালিটিক্স ও রিপোর্টস</h1>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">আপনার ব্যবসার সেলস ও আর্থিক পারফরম্যান্স এর গ্রাফিকাল অ্যানালিসিস</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                        <h3 class="font-bold text-slate-900 dark:text-white text-sm">ইনভয়েস স্ট্যাটাস পাই-চার্ট</h3>
+                        <div class="h-64 relative flex items-center justify-center">
+                            <canvas id="analyticsStatusChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                        <h3 class="font-bold text-slate-900 dark:text-white text-sm">টপ ৩ কাস্টমার (আয় অনুযায়ী)</h3>
+                        <div id="analytics-top-customers" class="space-y-4 pt-2">
+                            <!-- Dynamic top customers -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ================= SECTION 9: TEMPLATES ================= -->
+            <section id="sec-templates" class="view-section space-y-6">
+                <div>
+                    <h1 class="text-2xl font-bold text-slate-900 dark:text-white">ইনভয়েস টেমপ্লেটসমূহ</h1>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">আপনার পছন্দ অনুযায়ী যেকোনো সময় ইনভয়েসের ডিজাইন লেআউট পরিবর্তন করুন</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Template Card 1 -->
+                    <div onclick="selectTemplateAndBuild('classic')" class="bg-white dark:bg-slate-800 p-5 rounded-2xl border-2 border-brand-500 hover:border-brand-600 cursor-pointer shadow-md transition space-y-3">
+                        <div class="h-36 bg-slate-100 dark:bg-slate-900 rounded-lg p-3 border border-slate-200 dark:border-slate-700 flex flex-col justify-between text-[8px] font-mono">
+                            <div class="border-b pb-1 font-bold">CLASSIC TEMPLATE</div>
+                            <div class="space-y-1">
+                                <div class="bg-slate-300 dark:bg-slate-700 h-2 w-3/4 rounded"></div>
+                                <div class="bg-slate-300 dark:bg-slate-700 h-2 w-1/2 rounded"></div>
+                            </div>
+                            <div class="text-right font-bold text-brand-600">TOTAL: $00.00</div>
+                        </div>
+                        <div>
+                            <span class="font-bold text-slate-900 dark:text-white block">১. Classic (ক্লাসিক)</span>
+                            <span class="text-xs text-slate-500">পারম্পরিক ও পরিষ্কার স্ট্যান্ডার্ড বিজনেস ইনভয়েস</span>
+                        </div>
+                    </div>
+
+                    <!-- Template Card 2 -->
+                    <div onclick="selectTemplateAndBuild('modern')" class="bg-white dark:bg-slate-800 p-5 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-brand-500 cursor-pointer shadow-sm hover:shadow-md transition space-y-3">
+                        <div class="h-36 bg-blue-50 dark:bg-slate-900 rounded-lg p-3 border border-blue-200 dark:border-slate-700 flex flex-col justify-between text-[8px] font-mono">
+                            <div class="bg-brand-600 text-white p-1 rounded font-bold">MODERN TEMPLATE</div>
+                            <div class="space-y-1">
+                                <div class="bg-slate-300 dark:bg-slate-700 h-2 w-3/4 rounded"></div>
+                            </div>
+                            <div class="text-right font-bold text-brand-600">TOTAL: $00.00</div>
+                        </div>
+                        <div>
+                            <span class="font-bold text-slate-900 dark:text-white block">২. Modern (মডার্ন)</span>
+                            <span class="text-xs text-slate-500">বোল্ড হেডার ও প্রিমিয়াম আইটি SaaS লুক</span>
+                        </div>
+                    </div>
+
+                    <!-- Template Card 3 -->
+                    <div onclick="selectTemplateAndBuild('minimal')" class="bg-white dark:bg-slate-800 p-5 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-brand-500 cursor-pointer shadow-sm hover:shadow-md transition space-y-3">
+                        <div class="h-36 bg-slate-50 dark:bg-slate-900 rounded-lg p-3 border border-slate-200 dark:border-slate-700 flex flex-col justify-between text-[8px] font-mono">
+                            <div class="font-bold text-slate-900 dark:text-white">MINIMAL TEMPLATE</div>
+                            <div class="space-y-1">
+                                <div class="bg-slate-200 dark:bg-slate-700 h-1.5 w-full rounded"></div>
+                                <div class="bg-slate-200 dark:bg-slate-700 h-1.5 w-full rounded"></div>
+                            </div>
+                            <div class="font-bold">TOTAL: $00.00</div>
+                        </div>
+                        <div>
+                            <span class="font-bold text-slate-900 dark:text-white block">৩. Minimal (মিনিমাল)</span>
+                            <span class="text-xs text-slate-500">সহজ, মার্জিত ও অতিরিক্ত দাগহীন লেআউট</span>
+                        </div>
+                    </div>
+
+                    <!-- Template Card 4 -->
+                    <div onclick="selectTemplateAndBuild('corporate')" class="bg-white dark:bg-slate-800 p-5 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-brand-500 cursor-pointer shadow-sm hover:shadow-md transition space-y-3">
+                        <div class="h-36 bg-slate-900 text-white rounded-lg p-3 flex flex-col justify-between text-[8px] font-mono">
+                            <div class="border-b border-slate-700 pb-1 font-bold">CORPORATE TEMPLATE</div>
+                            <div class="space-y-1">
+                                <div class="bg-slate-700 h-2 w-3/4 rounded"></div>
+                            </div>
+                            <div class="text-right font-bold text-emerald-400">TOTAL: $00.00</div>
+                        </div>
+                        <div>
+                            <span class="font-bold text-slate-900 dark:text-white block">৪. Corporate (কর্পোরেট)</span>
+                            <span class="text-xs text-slate-500">গাম্ভীর্যপূর্ণ ও বড় এজেন্সির উপযোগী লেআউট</span>
+                        </div>
+                    </div>
+
+                    <!-- Template Card 5 -->
+                    <div onclick="selectTemplateAndBuild('elegant')" class="bg-white dark:bg-slate-800 p-5 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-brand-500 cursor-pointer shadow-sm hover:shadow-md transition space-y-3">
+                        <div class="h-36 bg-purple-50 dark:bg-slate-900 rounded-lg p-3 border border-purple-200 dark:border-slate-700 flex flex-col justify-between text-[8px] font-mono">
+                            <div class="font-serif font-bold text-purple-900 dark:text-purple-300">ELEGANT INVOICE</div>
+                            <div class="space-y-1">
+                                <div class="bg-purple-200 dark:bg-slate-700 h-2 w-3/4 rounded"></div>
+                            </div>
+                            <div class="text-right font-bold text-purple-700">TOTAL: $00.00</div>
+                        </div>
+                        <div>
+                            <span class="font-bold text-slate-900 dark:text-white block">৫. Elegant (এলিগ্যান্ট)</span>
+                            <span class="text-xs text-slate-500">আভিজাত্যপূর্ণ ফন্ট ও সুন্দর স্টাইলিং</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ================= SECTION 10: SETTINGS ================= -->
+            <section id="sec-settings" class="view-section space-y-6">
+                <div>
+                    <h1 class="text-2xl font-bold text-slate-900 dark:text-white">অ্যাপ সেটিংস</h1>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">আপনার ব্যবসা ও অ্যাপ্লিকেশন কাস্টমাইজ করুন</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 p-6 rounded-xl border border-slate-200 dark:border-slate-700 space-y-6 max-w-2xl">
+                    <h3 class="font-bold text-base text-slate-900 dark:text-white border-b pb-2">ইনভয়েস ডিফল্ট সেটিংস</h3>
+                    
+                    <div class="space-y-4 text-xs">
+                        <div>
+                            <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ইনভয়েস প্রফিক্স (Prefix)</label>
+                            <input type="text" id="setting-prefix" value="INV-2026-" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                        </div>
+
+                        <div>
+                            <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ডিফল্ট ট্যাক্স / VAT (%)</label>
+                            <input type="number" id="setting-tax" value="0" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                        </div>
+
+                        <div>
+                            <label class="block font-medium text-slate-700 dark:text-slate-300 mb-1">ডিফল্ট মুদ্রা (Currency)</label>
+                            <select id="setting-currency" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                                <option value="BDT">BDT (৳)</option>
+                                <option value="USD">USD ($)</option>
+                                <option value="EUR">EUR (€)</option>
+                            </select>
+                        </div>
+
+                        <button onclick="saveAppSettings()" class="bg-brand-600 hover:bg-brand-700 text-white font-medium px-4 py-2 rounded-lg shadow">
+                            সেটিংস সেভ করুন
+                        </button>
+                    </div>
+
+                    <h3 class="font-bold text-base text-slate-900 dark:text-white border-b pb-2 pt-4">ডেটা ব্যাকআপ ও রিকভারি (Data Import/Export)</h3>
+                    
+                    <div class="flex flex-wrap gap-3">
+                        <button onclick="exportDataJSON()" class="bg-slate-800 hover:bg-slate-900 text-white text-xs font-medium px-4 py-2.5 rounded-lg flex items-center gap-2">
+                            <i data-lucide="download-cloud" class="w-4 h-4"></i> ডেটা Export করুন (JSON)
+                        </button>
+                        <label class="bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-800 dark:text-slate-200 text-xs font-medium px-4 py-2.5 rounded-lg flex items-center gap-2 cursor-pointer">
+                            <i data-lucide="upload-cloud" class="w-4 h-4"></i> ডেটা Import করুন
+                            <input type="file" accept=".json" onchange="importDataJSON(event)" class="hidden">
+                        </label>
+                        <button onclick="resetToDemoData()" class="bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/40 text-rose-600 dark:text-rose-300 text-xs font-medium px-4 py-2.5 rounded-lg flex items-center gap-2 border border-rose-200 dark:border-rose-800">
+                            <i data-lucide="rotate-ccw" class="w-4 h-4"></i> ডেমো ডেটা রিসেট করুন
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- ================= MODALS & OVERLAYS ================= -->
+
+    <!-- Customer Modal (Add/Edit) -->
+    <div id="modal-customer" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-slate-800 w-full max-w-md rounded-2xl p-6 shadow-2xl space-y-4 border border-slate-200 dark:border-slate-700">
+            <div class="flex justify-between items-center border-b pb-3 border-slate-100 dark:border-slate-700">
+                <h3 class="font-bold text-slate-900 dark:text-white text-base" id="modal-customer-title">নতুন কাস্টমার যোগ করুন</h3>
+                <button onclick="closeCustomerModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <form onsubmit="saveCustomerForm(event)" class="space-y-3 text-xs">
+                <input type="hidden" id="modal-cust-id">
+                <div>
+                    <label class="block font-medium mb-1">কাস্টমার / কোম্পানির নাম *</label>
+                    <input type="text" id="modal-cust-name" required class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">কোম্পানির নাম (ঐচ্ছিক)</label>
+                    <input type="text" id="modal-cust-company" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">ইমেইল</label>
+                    <input type="email" id="modal-cust-email" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">ফোন</label>
+                    <input type="text" id="modal-cust-phone" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">ঠিকানা</label>
+                    <textarea id="modal-cust-address" rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white"></textarea>
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button type="button" onclick="closeCustomerModal()" class="px-4 py-2 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 rounded-lg">বাতিল</button>
+                    <button type="submit" class="px-4 py-2 bg-brand-600 text-white font-medium rounded-lg shadow">সংরক্ষণ করুন</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Product Modal (Add/Edit) -->
+    <div id="modal-product" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-slate-800 w-full max-w-md rounded-2xl p-6 shadow-2xl space-y-4 border border-slate-200 dark:border-slate-700">
+            <div class="flex justify-between items-center border-b pb-3 border-slate-100 dark:border-slate-700">
+                <h3 class="font-bold text-slate-900 dark:text-white text-base" id="modal-product-title">নতুন পণ্য/সেবা যোগ করুন</h3>
+                <button onclick="closeProductModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <form onsubmit="saveProductForm(event)" class="space-y-3 text-xs">
+                <input type="hidden" id="modal-prod-id">
+                <div>
+                    <label class="block font-medium mb-1">আইটেম/সেবার নাম *</label>
+                    <input type="text" id="modal-prod-name" required class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">বিবরণ</label>
+                    <input type="text" id="modal-prod-desc" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-medium mb-1">ডিফল্ট মূল্য (৳)</label>
+                        <input type="number" id="modal-prod-price" min="0" required class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                    </div>
+                    <div>
+                        <label class="block font-medium mb-1">ইউনিট (যেমন: পিস, ঘণ্টা)</label>
+                        <input type="text" id="modal-prod-unit" placeholder="পিস" class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 dark:text-white">
+                    </div>
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button type="button" onclick="closeProductModal()" class="px-4 py-2 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 rounded-lg">বাতিল</button>
+                    <button type="submit" class="px-4 py-2 bg-brand-600 text-white font-medium rounded-lg shadow">সংরক্ষণ করুন</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Confirm Delete Modal -->
+    <div id="modal-delete" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-slate-800 w-full max-w-sm rounded-2xl p-6 shadow-2xl text-center space-y-4 border border-slate-200 dark:border-slate-700">
+            <div class="w-12 h-12 bg-rose-100 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 rounded-full flex items-center justify-center mx-auto">
+                <i data-lucide="alert-triangle" class="w-6 h-6"></i>
+            </div>
+            <div>
+                <h3 class="font-bold text-slate-900 dark:text-white text-base">মুছে ফেলার নিশ্চিতকরণ</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1" id="modal-delete-text">আপনি কি এই তথ্যটি স্থায়ীভাবে মুছে ফেলতে চান?</p>
+            </div>
+            <div class="flex justify-center gap-3 pt-2 text-xs">
+                <button onclick="closeDeleteModal()" class="px-4 py-2 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 rounded-lg font-medium">বাতিল</button>
+                <button id="modal-delete-confirm-btn" class="px-4 py-2 bg-rose-600 hover:bg-rose-700 text-white font-medium rounded-lg shadow">মুছে ফেলুন</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Command Palette Overlay -->
+    <div id="command-palette" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm hidden flex items-start justify-center pt-20 p-4">
+        <div class="bg-white dark:bg-slate-800 w-full max-w-lg rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+            <div class="p-3 border-b border-slate-200 dark:border-slate-700 flex items-center gap-2">
+                <i data-lucide="search" class="w-4 h-4 text-slate-400"></i>
+                <input type="text" id="cmd-input" oninput="filterCommandPalette(this.value)" placeholder="নেভিগেট করুন বা টাইপ করুন (যেমন: নতুন ইনভয়েস, কাস্টমার, সেটিং)..." class="w-full bg-transparent text-sm dark:text-white outline-none">
+            </div>
+            <div class="p-2 max-h-64 overflow-y-auto text-xs space-y-1" id="cmd-results">
+                <!-- Dynamic command results -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="no-print fixed bottom-5 right-5 z-50 flex flex-col gap-2"></div>
+
+
+    <!-- ================= JAVASCRIPT APPLICATION CORE ================= -->
+    <script>
+        /**
+         * BANGLA INVOICE SAAS APPLICATION STATE & CONTROLLER
+         */
+
+        // App Initial State
+        const DEFAULT_SETTINGS = {
+            prefix: 'INV-2026-',
+            nextNumber: 1,
+            defaultTax: 0,
+            currency: 'BDT',
+            theme: 'light',
+            template: 'classic',
+            accentColor: 'accent-navy',
+            bizName: 'রহমান ডিজিটাল সলিউশনস',
+            bizEmail: 'contact@rahman-digital.com',
+            bizPhone: '+৮৮০ ১৭০০০-০০০০০',
+            bizAddress: 'লেভেল ৪, গুলশান এভিনিউ, ঢাকা-১২১২',
+            bizTaxId: 'BIN-987654321',
+            bizLogo: ''
+        };
+
+        let state = {
+            settings: { ...DEFAULT_SETTINGS },
+            invoices: [],
+            customers: [],
+            products: [],
+            activeView: 'landing',
+            currentInvoiceFilter: 'All',
+            editingInvoiceId: null,
+            currentTemplate: 'classic',
+            currentAccentColor: 'accent-navy',
+            logoBase64: ''
+        };
+
+        // Charts references
+        let revenueChartInstance = null;
+        let analyticsStatusChartInstance = null;
+
+        // Initialize Application
+        document.addEventListener('DOMContentLoaded', () => {
+            loadStateFromStorage();
+            lucide.createIcons();
+            initCommandPaletteShortcuts();
+            setupDefaultDates();
+            renderAllViews();
+        });
+
+        // Local Storage Sync
+        function loadStateFromStorage() {
+            const saved = localStorage.getItem('bangla_invoice_saas_data');
+            if (saved) {
+                try {
+                    const parsed = JSON.parse(saved);
+                    state.settings = { ...DEFAULT_SETTINGS, ...parsed.settings };
+                    state.invoices = parsed.invoices || [];
+                    state.customers = parsed.customers || [];
+                    state.products = parsed.products || [];
+                } catch(e) {
+                    seedDemoData();
+                }
+            } else {
+                seedDemoData();
+            }
+            state.currentTemplate = state.settings.template || 'classic';
+            state.currentAccentColor = state.settings.accentColor || 'accent-navy';
+            state.logoBase64 = state.settings.bizLogo || '';
+        }
+
+        function saveStateToStorage() {
+            localStorage.setItem('bangla_invoice_saas_data', JSON.stringify({
+                settings: state.settings,
+                invoices: state.invoices,
+                customers: state.customers,
+                products: state.products
+            }));
+        }
+
+        // Seed Realistic Demo Data
+        function seedDemoData() {
+            state.settings = { ...DEFAULT_SETTINGS };
+            state.customers = [
+                { id: 'cust-1', name: 'আব্দুর রহমান', company: 'রহমান ট্রেডার্স', email: 'rahman@traders.bd', phone: '01711223344', address: 'মতিঝিল বা/এ, ঢাকা' },
+                { id: 'cust-2', name: 'তাহসিনা আহমেদ', company: 'ABC Digital Ltd.', email: 'info@abcdigital.com', phone: '01899887766', address: 'ধানমন্ডি ২৭, ঢাকা' },
+                { id: 'cust-3', name: 'নূর আলম', company: 'নূর টেকনোলজি', email: 'nur@nurtech.io', phone: '01555443322', address: 'জিইসি মোড়, চট্টগ্রাম' }
+            ];
+
+            state.products = [
+                { id: 'prod-1', name: 'ওয়েবসাইট ডিজাইন ও ডেভেলপমেন্ট', desc: 'রেসপন্সিভ ৫ পেজের বিজনেস ওয়েবসাইট', price: 25000, unit: 'প্রজেক্ট' },
+                { id: 'prod-2', name: 'সোশ্যাল মিডিয়া মার্কেটিং', desc: '১ মাসের জন্য ১০টি ব্যানার ও ফেসবুক এডস', price: 12000, unit: 'মাস' },
+                { id: 'prod-3', name: 'লোগো ও ব্র্যান্ডিং গাইডলাইন', desc: 'ভেক্টর লোগো সহ ব্র্যান্ড গাইডলাইন', price: 8000, unit: 'প্যাক' }
+            ];
+
+            state.invoices = [
+                {
+                    id: 'INV-2026-0001',
+                    number: 'INV-2026-0001',
+                    date: '2026-02-01',
+                    dueDate: '2026-02-15',
+                    currency: 'BDT',
+                    bizName: 'রহমান ডিজিটাল সলিউশনস',
+                    bizEmail: 'contact@rahman-digital.com',
+                    bizPhone: '+৮৮০ ১৭০০০-০০০০০',
+                    bizAddress: 'লেভেল ৪, গুলশান এভিনিউ, ঢাকা',
+                    bizTaxId: 'BIN-987654321',
+                    bizLogo: '',
+                    custName: 'রহমান ট্রেডার্স',
+                    custEmail: 'rahman@traders.bd',
+                    custPhone: '01711223344',
+                    custAddress: 'মতিঝিল বা/এ, ঢাকা',
+                    items: [
+                        { name: 'ওয়েবসাইট ডিজাইন ও ডেভেলপমেন্ট', desc: 'রেসপন্সিভ প্রফেশনাল ওয়েবসাইট', qty: 1, unit: 'প্রজেক্ট', price: 25000 }
+                    ],
+                    discount: 1000,
+                    taxRate: 5,
+                    paidAmount: 25200,
+                    status: 'Paid',
+                    paymentInfo: 'বিকাশ পার্সোনাল: 01700000000',
+                    notes: 'ধন্যবাদ আমাদের সাথে কাজ করার জন্য।',
+                    terms: 'পরিশোধিত বিলের জন্য অতিরিক্ত চার্জ প্রযোজ্য নয়।',
+                    template: 'classic',
+                    accentColor: 'accent-navy'
+                },
+                {
+                    id: 'INV-2026-0002',
+                    number: 'INV-2026-0002',
+                    date: '2026-02-10',
+                    dueDate: '2026-02-24',
+                    currency: 'BDT',
+                    bizName: 'রহমান ডিজিটাল সলিউশনস',
+                    bizEmail: 'contact@rahman-digital.com',
+                    bizPhone: '+৮৮০ ১৭০০০-০০০০০',
+                    bizAddress: 'লেভেল ৪, গুলশান এভিনিউ, ঢাকা',
+                    bizTaxId: '',
+                    bizLogo: '',
+                    custName: 'ABC Digital Ltd.',
+                    custEmail: 'info@abcdigital.com',
+                    custPhone: '01899887766',
+                    custAddress: 'ধানমন্ডি ২৭, ঢাকা',
+                    items: [
+                        { name: 'সোশ্যাল মিডিয়া মার্কেটিং', desc: 'ফেসবুক ও ইনস্টাগ্রাম ক্যাম্পেইন', qty: 2, unit: 'মাস', price: 12000 }
+                    ],
+                    discount: 0,
+                    taxRate: 0,
+                    paidAmount: 0,
+                    status: 'Pending',
+                    paymentInfo: 'ব্যাংক A/C: 10293847561, ডাচ বাংলা ব্যাংক',
+                    notes: 'দয়া করে মেয়াদের মধ্যে পেমেন্ট সম্পন্ন করুন।',
+                    terms: 'দেরি হলে ৫% বিলম্ব ফি প্রযোজ্য হতে পারে।',
+                    template: 'modern',
+                    accentColor: 'accent-blue'
+                }
+            ];
+
+            saveStateToStorage();
+        }
+
+        function resetToDemoData() {
+            if(confirm('আপনি কি সমস্ত ডাটা রিসেট করে ডেমো ডাটাতে ফিরে যেতে চান?')) {
+                seedDemoData();
+                loadStateFromStorage();
+                renderAllViews();
+                showToast('ডেমো ডেটা পুনরায় রিসেট করা হয়েছে', 'success');
+            }
+        }
+
+        // Calculation Helpers
+        function computeInvoiceTotals(inv) {
+            let subtotal = 0;
+            if (inv.items && Array.isArray(inv.items)) {
+                inv.items.forEach(item => {
+                    const q = parseFloat(item.qty) || 0;
+                    const p = parseFloat(item.price) || 0;
+                    subtotal += q * p;
+                });
+            }
+            const discount = parseFloat(inv.discount) || 0;
+            const taxableAmount = Math.max(0, subtotal - discount);
+            const taxRate = parseFloat(inv.taxRate) || 0;
+            const taxAmount = (taxableAmount * taxRate) / 100;
+            const grandTotal = taxableAmount + taxAmount;
+            const paid = parseFloat(inv.paidAmount) || 0;
+            const due = Math.max(0, grandTotal - paid);
+
+            return { subtotal, discount, taxableAmount, taxAmount, grandTotal, paid, due };
+        }
+
+        function formatMoney(amount, currency = 'BDT') {
+            const sym = currency === 'BDT' ? '৳ ' : currency === 'USD' ? '$ ' : currency === 'EUR' ? '€ ' : '';
+            return sym + Number(amount || 0).toLocaleString('bn-BD', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        }
+
+        // Navigation Controller
+        function navigateTo(section) {
+            state.activeView = section;
+            
+            // Hide all section views
+            document.querySelectorAll('.view-section').forEach(el => el.classList.remove('active'));
+            
+            // Activate selected
+            const target = document.getElementById(`sec-${section}`);
+            if (target) {
+                target.classList.add('active');
+            }
+
+            // Update Desktop Sidebar Active States
+            document.querySelectorAll('.sidebar-btn').forEach(btn => {
+                btn.classList.remove('bg-brand-50', 'dark:bg-slate-800', 'text-brand-600', 'dark:text-brand-400', 'font-bold');
+            });
+            const activeNavBtn = document.getElementById(`nav-item-${section}`);
+            if (activeNavBtn) {
+                activeNavBtn.classList.add('bg-brand-50', 'dark:bg-slate-800', 'text-brand-600', 'dark:text-brand-400', 'font-bold');
+            }
+
+            // Re-render views dynamically
+            if (section === 'dashboard') renderDashboard();
+            else if (section === 'invoices') renderInvoicesListTable();
+            else if (section === 'customers') renderCustomersTable();
+            else if (section === 'products') renderProductsTable();
+            else if (section === 'payments') renderPaymentsTable();
+            else if (section === 'analytics') renderAnalytics();
+            else if (section === 'settings') populateSettingsFields();
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            lucide.createIcons();
+        }
+
+        // Set default dates in Form
+        function setupDefaultDates() {
+            const today = new Date().toISOString().split('T')[0];
+            const due = new Date(Date.now() + 14 * 24 * 60 * 60 * 1000).toISOString().split('T')[0];
+            
+            const dateEl = document.getElementById('field-inv-date');
+            const dueEl = document.getElementById('field-inv-duedate');
+            if (dateEl && !dateEl.value) dateEl.value = today;
+            if (dueEl && !dueEl.value) dueEl.value = due;
+        }
+
+        // RENDER ALL VIEWS CORE
+        function renderAllViews() {
+            populateSettingsFields();
+            populateCustomerSelectDropdown();
+            renderDashboard();
+            renderInvoicesListTable();
+            renderCustomersTable();
+            renderProductsTable();
+            renderPaymentsTable();
+            updateLivePreview();
+        }
+
+        // ================= DASHBOARD RENDERER =================
+        function renderDashboard() {
+            let totalCount = state.invoices.length;
+            let totalAmount = 0;
+            let paidAmount = 0;
+            let dueAmount = 0;
+            let paidCount = 0;
+            let dueCount = 0;
+
+            let statusCounts = { Paid: 0, Pending: 0, Overdue: 0, Draft: 0 };
+
+            state.invoices.forEach(inv => {
+                const totals = computeInvoiceTotals(inv);
+                totalAmount += totals.grandTotal;
+                paidAmount += totals.paid;
+                dueAmount += totals.due;
+
+                if (inv.status === 'Paid') { paidCount++; statusCounts.Paid++; }
+                else if (inv.status === 'Pending') { dueCount++; statusCounts.Pending++; }
+                else if (inv.status === 'Overdue') { dueCount++; statusCounts.Overdue++; }
+                else if (inv.status === 'Draft') statusCounts.Draft++;
+            });
+
+            document.getElementById('dash-stat-total-count').innerText = totalCount;
+            document.getElementById('dash-stat-total-amount').innerText = formatMoney(totalAmount);
+            document.getElementById('dash-stat-paid-amount').innerText = formatMoney(paidAmount);
+            document.getElementById('dash-stat-paid-count').innerText = `${paidCount}টি ইনভয়েস`;
+            document.getElementById('dash-stat-due-amount').innerText = formatMoney(dueAmount);
+            document.getElementById('dash-stat-due-count').innerText = `${dueCount}টি ইনভয়েস`;
+
+            // Status breakdown bars
+            const breakdownContainer = document.getElementById('dash-status-breakdown');
+            breakdownContainer.innerHTML = `
+                ${renderStatusProgressBar('পরিশোধিত (Paid)', statusCounts.Paid, totalCount, 'bg-emerald-500')}
+                ${renderStatusProgressBar('পেন্ডিং (Pending)', statusCounts.Pending, totalCount, 'bg-amber-500')}
+                ${renderStatusProgressBar('বকেয়া (Overdue)', statusCounts.Overdue, totalCount, 'bg-rose-500')}
+                ${renderStatusProgressBar('খসড়া (Draft)', statusCounts.Draft, totalCount, 'bg-slate-400')}
+            `;
+
+            // Recent invoices table
+            const recentTbody = document.getElementById('dash-recent-table-body');
+            const recent = [...state.invoices].slice(-5).reverse();
+            
+            if (recent.length === 0) {
+                recentTbody.innerHTML = `<tr><td colspan="6" class="text-center p-8 text-slate-400 text-xs">কোনো ইনভয়েস পাওয়া যায়নি। 'নতুন ইনভয়েস' বাটনে ক্লিক করে তৈরি করুন।</td></tr>`;
+            } else {
+                recentTbody.innerHTML = recent.map(inv => {
+                    const t = computeInvoiceTotals(inv);
+                    return `
+                        <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
+                            <td class="p-3.5 pl-5 font-mono text-xs font-semibold text-brand-600 dark:text-brand-400">${inv.number}</td>
+                            <td class="p-3.5 font-medium text-slate-900 dark:text-white">${escapeHTML(inv.custName || 'অনির্দিষ্ট কাস্টমার')}</td>
+                            <td class="p-3.5 text-xs text-slate-500">${inv.date}</td>
+                            <td class="p-3.5 font-semibold text-slate-900 dark:text-white">${formatMoney(t.grandTotal, inv.currency)}</td>
+                            <td class="p-3.5">${getStatusBadgeHTML(inv.status)}</td>
+                            <td class="p-3.5 text-right pr-5">
+                                <button onclick="editInvoice('${inv.id}')" class="text-slate-500 hover:text-brand-600 p-1"><i data-lucide="edit-3" class="w-4 h-4"></i></button>
+                            </td>
+                        </tr>
+                    `;
+                }).join('');
+            }
+
+            renderRevenueChart();
+            lucide.createIcons();
+        }
+
+        function renderStatusProgressBar(label, count, total, colorClass) {
+            const pct = total > 0 ? Math.round((count / total) * 100) : 0;
+            return `
+                <div>
+                    <div class="flex justify-between text-xs font-medium mb-1 text-slate-700 dark:text-slate-300">
+                        <span>${label}</span>
+                        <span>${count} (${pct}%)</span>
+                    </div>
+                    <div class="w-full h-2 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden">
+                        <div class="h-full ${colorClass}" style="width: ${pct}%"></div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderRevenueChart() {
+            const ctx = document.getElementById('revenueChart');
+            if(!ctx) return;
+
+            if(revenueChartInstance) revenueChartInstance.destroy();
+
+            const months = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই'];
+            revenueChartInstance = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: months,
+                    datasets: [{
+                        label: 'আয় (BDT)',
+                        data: [15000, 35200, 28000, 45000, 52000, 48000, 60000],
+                        borderColor: '#2563eb',
+                        backgroundColor: 'rgba(37, 99, 235, 0.1)',
+                        fill: true,
+                        tension: 0.35,
+                        borderWidth: 2
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        y: { grid: { color: 'rgba(0,0,0,0.05)' } },
+                        x: { grid: { display: false } }
+                    }
+                }
+            });
+        }
+
+        // ================= INVOICE BUILDER & LIVE PREVIEW =================
+        function createNewInvoice() {
+            state.editingInvoiceId = null;
+            document.getElementById('builder-title-heading').innerText = 'নতুন ইনভয়েস তৈরি করুন';
+            
+            // Auto generate Next Invoice Number
+            const numStr = String(state.settings.nextNumber || 1).padStart(4, '0');
+            document.getElementById('field-inv-number').value = `${state.settings.prefix || 'INV-2026-'}${numStr}`;
+            
+            setupDefaultDates();
+
+            // Populate biz defaults
+            document.getElementById('field-biz-name').value = state.settings.bizName || '';
+            document.getElementById('field-biz-email').value = state.settings.bizEmail || '';
+            document.getElementById('field-biz-phone').value = state.settings.bizPhone || '';
+            document.getElementById('field-biz-address').value = state.settings.bizAddress || '';
+            document.getElementById('field-biz-taxid').value = state.settings.bizTaxId || '';
+            
+            // Clear customer
+            document.getElementById('field-cust-name').value = '';
+            document.getElementById('field-cust-email').value = '';
+            document.getElementById('field-cust-phone').value = '';
+            document.getElementById('field-cust-address').value = '';
+            
+            // Clear items and add 1 default
+            const itemsContainer = document.getElementById('items-container');
+            itemsContainer.innerHTML = '';
+            addInvoiceItemRow('ওয়েবসাইট সার্ভিস ডিজাইন', 'ডিজিটাল প্রজেক্ট সার্ভিস', 1, 'পিস', 15000);
+
+            document.getElementById('field-inv-discount').value = 0;
+            document.getElementById('field-inv-taxrate').value = state.settings.defaultTax || 0;
+            document.getElementById('field-inv-paid').value = 0;
+            document.getElementById('field-inv-status').value = 'Pending';
+
+            navigateTo('builder');
+        }
+
+        function addInvoiceItemRow(name = '', desc = '', qty = 1, unit = 'পিস', price = 0) {
+            const container = document.getElementById('items-container');
+            const rowId = 'item-row-' + Date.now() + Math.random().toString(36).substr(2, 4);
+
+            const div = document.createElement('div');
+            div.id = rowId;
+            div.className = "p-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 space-y-2 text-xs relative";
+            div.innerHTML = `
+                <div class="flex justify-between items-center gap-2">
+                    <input type="text" placeholder="পণ্য বা সেবার নাম" value="${escapeHTML(name)}" oninput="updateLivePreview()" class="item-name-input w-full px-2.5 py-1.5 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 dark:text-white font-medium">
+                    <button type="button" onclick="removeInvoiceItemRow('${rowId}')" class="text-rose-500 hover:text-rose-700 p-1"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+                </div>
+                <input type="text" placeholder="বিবরণ (ঐচ্ছিক)" value="${escapeHTML(desc)}" oninput="updateLivePreview()" class="item-desc-input w-full px-2.5 py-1 rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 dark:text-white text-slate-500">
+                <div class="grid grid-cols-3 gap-2">
+                    <div>
+                        <label class="text-[10px] text-slate-400 block">পরিমাণ</label>
+                        <input type="number" min="1" value="${qty}" oninput="updateLivePreview()" class="item-qty-input w-full px-2 py-1 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 dark:text-white">
+                    </div>
+                    <div>
+                        <label class="text-[10px] text-slate-400 block">ইউনিট</label>
+                        <input type="text" value="${unit}" oninput="updateLivePreview()" class="item-unit-input w-full px-2 py-1 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 dark:text-white">
+                    </div>
+                    <div>
+                        <label class="text-[10px] text-slate-400 block">একক মূল্য (৳)</label>
+                        <input type="number" min="0" value="${price}" oninput="updateLivePreview()" class="item-price-input w-full px-2 py-1 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 dark:text-white font-semibold">
+                    </div>
+                </div>
+            `;
+            container.appendChild(div);
+            lucide.createIcons();
+            updateLivePreview();
+        }
+
+        function removeInvoiceItemRow(rowId) {
+            const el = document.getElementById(rowId);
+            if(el) el.remove();
+            updateLivePreview();
+        }
+
+        function handleLogoUpload(input) {
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    state.logoBase64 = e.target.result;
+                    updateLivePreview();
+                };
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+
+        function getCurrentFormInvoiceData() {
+            const items = [];
+            document.querySelectorAll('#items-container > div').forEach(row => {
+                items.push({
+                    name: row.querySelector('.item-name-input')?.value || '',
+                    desc: row.querySelector('.item-desc-input')?.value || '',
+                    qty: parseFloat(row.querySelector('.item-qty-input')?.value) || 0,
+                    unit: row.querySelector('.item-unit-input')?.value || '',
+                    price: parseFloat(row.querySelector('.item-price-input')?.value) || 0
+                });
+            });
+
+            return {
+                id: state.editingInvoiceId || document.getElementById('field-inv-number').value,
+                number: document.getElementById('field-inv-number').value,
+                date: document.getElementById('field-inv-date').value,
+                dueDate: document.getElementById('field-inv-duedate').value,
+                currency: document.getElementById('field-inv-currency').value,
+                bizName: document.getElementById('field-biz-name').value,
+                bizEmail: document.getElementById('field-biz-email').value,
+                bizPhone: document.getElementById('field-biz-phone').value,
+                bizAddress: document.getElementById('field-biz-address').value,
+                bizTaxId: document.getElementById('field-biz-taxid').value,
+                bizLogo: state.logoBase64,
+                custName: document.getElementById('field-cust-name').value,
+                custEmail: document.getElementById('field-cust-email').value,
+                custPhone: document.getElementById('field-cust-phone').value,
+                custAddress: document.getElementById('field-cust-address').value,
+                items: items,
+                discount: parseFloat(document.getElementById('field-inv-discount').value) || 0,
+                taxRate: parseFloat(document.getElementById('field-inv-taxrate').value) || 0,
+                paidAmount: parseFloat(document.getElementById('field-inv-paid').value) || 0,
+                status: document.getElementById('field-inv-status').value,
+                paymentInfo: document.getElementById('field-inv-paymentinfo').value,
+                notes: document.getElementById('field-inv-notes').value,
+                terms: document.getElementById('field-inv-terms').value,
+                template: state.currentTemplate,
+                accentColor: state.currentAccentColor
+            };
+        }
+
+        function updateLivePreview() {
+            const data = getCurrentFormInvoiceData();
+            const totals = computeInvoiceTotals(data);
+            const paperContainer = document.getElementById('printable-invoice-area');
+            
+            // Set accent class
+            paperContainer.className = `invoice-paper ${state.currentAccentColor} p-8 sm:p-10 rounded-2xl border border-slate-200 text-slate-900 text-sm mx-auto max-w-[800px]`;
+
+            const logoHTML = data.bizLogo ? `<img src="${data.bizLogo}" class="h-12 w-auto object-contain mb-2">` : '';
+
+            // Render live preview HTML based on selected template
+            paperContainer.innerHTML = `
+                <!-- Invoice Header -->
+                <div class="flex justify-between items-start border-b border-slate-200 pb-6 mb-6">
+                    <div>
+                        ${logoHTML}
+                        <h2 class="text-xl font-bold tracking-tight text-slate-900">${escapeHTML(data.bizName || 'আপনার কোম্পানির নাম')}</h2>
+                        <p class="text-xs text-slate-500">${escapeHTML(data.bizAddress)}</p>
+                        <p class="text-xs text-slate-500">${escapeHTML(data.bizEmail)} ${data.bizPhone ? '• ' + escapeHTML(data.bizPhone) : ''}</p>
+                        ${data.bizTaxId ? `<p class="text-[11px] text-slate-400 mt-1">VAT/Tax ID: ${escapeHTML(data.bizTaxId)}</p>` : ''}
+                    </div>
+                    <div class="text-right">
+                        <span class="text-2xl font-black uppercase tracking-widest dynamic-accent-text">INVOICE</span>
+                        <p class="font-mono text-sm font-semibold text-slate-700 mt-1">#${escapeHTML(data.number)}</p>
+                        <div class="mt-2 text-xs text-slate-500 space-y-0.5">
+                            <p>তারিখ: <span class="font-medium text-slate-800">${data.date}</span></p>
+                            <p>মেয়াদ: <span class="font-medium text-slate-800">${data.dueDate || 'N/A'}</span></p>
+                        </div>
+                        <div class="mt-2">${getStatusBadgeHTML(data.status)}</div>
+                    </div>
+                </div>
+
+                <!-- Customer Details -->
+                <div class="mb-6 bg-slate-50 p-4 rounded-xl border border-slate-100 flex justify-between">
+                    <div>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1">বিল গ্রাহক (Bill To):</span>
+                        <h4 class="font-bold text-slate-900 text-sm">${escapeHTML(data.custName || 'কাস্টমারের নাম')}</h4>
+                        <p class="text-xs text-slate-600">${escapeHTML(data.custAddress)}</p>
+                        <p class="text-xs text-slate-500">${escapeHTML(data.custEmail)} ${data.custPhone ? '• ' + escapeHTML(data.custPhone) : ''}</p>
+                    </div>
+                </div>
+
+                <!-- Items Table -->
+                <div class="mb-6 overflow-hidden rounded-xl border border-slate-200">
+                    <table class="w-full text-left border-collapse text-xs">
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-700 font-bold uppercase tracking-wider border-b border-slate-200">
+                                <th class="p-3">বিবরণ</th>
+                                <th class="p-3 text-center">পরিমাণ</th>
+                                <th class="p-3 text-right">একক মূল্য</th>
+                                <th class="p-3 text-right pr-4">মোট</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            ${data.items.length === 0 ? `<tr><td colspan="4" class="p-4 text-center text-slate-400">কোনো আইটেম যোগ করা হয়নি</td></tr>` : 
+                            data.items.map(item => `
+                                <tr>
+                                    <td class="p-3">
+                                        <p class="font-semibold text-slate-900">${escapeHTML(item.name || 'আইটেম নাম')}</p>
+                                        ${item.desc ? `<p class="text-[11px] text-slate-500">${escapeHTML(item.desc)}</p>` : ''}
+                                    </td>
+                                    <td class="p-3 text-center font-medium">${item.qty} ${escapeHTML(item.unit)}</td>
+                                    <td class="p-3 text-right">${formatMoney(item.price, data.currency)}</td>
+                                    <td class="p-3 text-right pr-4 font-semibold text-slate-900">${formatMoney(item.qty * item.price, data.currency)}</td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Totals Calculation Summary -->
+                <div class="flex justify-end mb-6">
+                    <div class="w-full sm:w-64 space-y-2 text-xs">
+                        <div class="flex justify-between text-slate-600">
+                            <span>সাবটোটাল (Subtotal):</span>
+                            <span class="font-medium text-slate-900">${formatMoney(totals.subtotal, data.currency)}</span>
+                        </div>
+                        ${totals.discount > 0 ? `
+                        <div class="flex justify-between text-emerald-600">
+                            <span>ডিসকাউন্ট:</span>
+                            <span>-${formatMoney(totals.discount, data.currency)}</span>
+                        </div>` : ''}
+                        ${totals.taxAmount > 0 ? `
+                        <div class="flex justify-between text-slate-600">
+                            <span>VAT / ট্যাক্স (${data.taxRate}%):</span>
+                            <span>+${formatMoney(totals.taxAmount, data.currency)}</span>
+                        </div>` : ''}
+                        <div class="border-t border-slate-200 pt-2 flex justify-between font-bold text-sm text-slate-900">
+                            <span>সর্বমোট (Grand Total):</span>
+                            <span class="dynamic-accent-text text-base">${formatMoney(totals.grandTotal, data.currency)}</span>
+                        </div>
+                        ${totals.paid > 0 ? `
+                        <div class="flex justify-between text-emerald-600 font-medium">
+                            <span>পরিশোধিত (Paid):</span>
+                            <span>${formatMoney(totals.paid, data.currency)}</span>
+                        </div>
+                        <div class="flex justify-between text-rose-600 font-bold border-t border-dashed border-slate-200 pt-1">
+                            <span>বকেয়া (Due Amount):</span>
+                            <span>${formatMoney(totals.due, data.currency)}</span>
+                        </div>` : ''}
+                    </div>
+                </div>
+
+                <!-- Payment Details & Notes -->
+                <div class="border-t border-slate-200 pt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                    <div>
+                        ${data.paymentInfo ? `
+                            <h5 class="font-bold text-slate-800 mb-1">পেমেন্ট মেথড:</h5>
+                            <p class="text-slate-600 bg-slate-50 p-2.5 rounded-lg border border-slate-100">${escapeHTML(data.paymentInfo)}</p>
+                        ` : ''}
+                        ${data.notes ? `
+                            <h5 class="font-bold text-slate-800 mb-1 mt-3">নোট:</h5>
+                            <p class="text-slate-500 italic">${escapeHTML(data.notes)}</p>
+                        ` : ''}
+                    </div>
+                    <div>
+                        ${data.terms ? `
+                            <h5 class="font-bold text-slate-800 mb-1">শর্তাবলী:</h5>
+                            <p class="text-slate-500 leading-relaxed">${escapeHTML(data.terms)}</p>
+                        ` : ''}
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center border-t border-slate-100 pt-4 text-[10px] text-slate-400">
+                    বাংলা ইনভয়েস দ্বারা প্রস্তুতকৃত • এটি একটি কম্পিউটার জেনারেটেড ইনভয়েস।
+                </div>
+            `;
+        }
+
+        function saveCurrentInvoice() {
+            const data = getCurrentFormInvoiceData();
+            if (!data.number) {
+                showToast('ইনভয়েস নম্বর প্রদান করুন', 'error');
+                return;
+            }
+
+            const existingIndex = state.invoices.findIndex(inv => inv.id === data.id);
+            if (existingIndex >= 0) {
+                state.invoices[existingIndex] = data;
+                showToast('ইনভয়েস সফলভাবে আপডেট হয়েছে', 'success');
+            } else {
+                state.invoices.push(data);
+                state.settings.nextNumber = (state.settings.nextNumber || 1) + 1;
+                showToast('নতুন ইনভয়েস সংরক্ষণ করা হয়েছে', 'success');
+            }
+
+            // Also check if customer should be saved
+            if (data.custName && !state.customers.some(c => c.name === data.custName)) {
+                state.customers.push({
+                    id: 'cust-' + Date.now(),
+                    name: data.custName,
+                    email: data.custEmail,
+                    phone: data.custPhone,
+                    address: data.custAddress
+                });
+            }
+
+            saveStateToStorage();
+            navigateTo('invoices');
+        }
+
+        function editInvoice(invId) {
+            const inv = state.invoices.find(i => i.id === invId);
+            if (!inv) return;
+
+            state.editingInvoiceId = inv.id;
+            document.getElementById('builder-title-heading').innerText = `ইনভয়েস এডিট: ${inv.number}`;
+
+            document.getElementById('field-inv-number').value = inv.number;
+            document.getElementById('field-inv-date').value = inv.date;
+            document.getElementById('field-inv-duedate').value = inv.dueDate || '';
+            document.getElementById('field-inv-currency').value = inv.currency || 'BDT';
+
+            document.getElementById('field-biz-name').value = inv.bizName || '';
+            document.getElementById('field-biz-email').value = inv.bizEmail || '';
+            document.getElementById('field-biz-phone').value = inv.bizPhone || '';
+            document.getElementById('field-biz-address').value = inv.bizAddress || '';
+            document.getElementById('field-biz-taxid').value = inv.bizTaxId || '';
+
+            document.getElementById('field-cust-name').value = inv.custName || '';
+            document.getElementById('field-cust-email').value = inv.custEmail || '';
+            document.getElementById('field-cust-phone').value = inv.custPhone || '';
+            document.getElementById('field-cust-address').value = inv.custAddress || '';
+
+            const itemsContainer = document.getElementById('items-container');
+            itemsContainer.innerHTML = '';
+            if (inv.items && inv.items.length > 0) {
+                inv.items.forEach(it => addInvoiceItemRow(it.name, it.desc, it.qty, it.unit, it.price));
+            } else {
+                addInvoiceItemRow();
+            }
+
+            document.getElementById('field-inv-discount').value = inv.discount || 0;
+            document.getElementById('field-inv-taxrate').value = inv.taxRate || 0;
+            document.getElementById('field-inv-paid').value = inv.paidAmount || 0;
+            document.getElementById('field-inv-status').value = inv.status || 'Pending';
+            document.getElementById('field-inv-paymentinfo').value = inv.paymentInfo || '';
+            document.getElementById('field-inv-notes').value = inv.notes || '';
+            document.getElementById('field-inv-terms').value = inv.terms || '';
+
+            state.currentTemplate = inv.template || 'classic';
+            state.currentAccentColor = inv.accentColor || 'accent-navy';
+
+            navigateTo('builder');
+        }
+
+        function duplicateInvoice(invId) {
+            const inv = state.invoices.find(i => i.id === invId);
+            if (!inv) return;
+
+            const newNumStr = String(state.settings.nextNumber || 1).padStart(4, '0');
+            const newInv = JSON.parse(JSON.stringify(inv));
+            newInv.id = `${state.settings.prefix || 'INV-2026-'}${newNumStr}`;
+            newInv.number = newInv.id;
+            newInv.date = new Date().toISOString().split('T')[0];
+            newInv.status = 'Draft';
+
+            state.invoices.push(newInv);
+            state.settings.nextNumber = (state.settings.nextNumber || 1) + 1;
+            saveStateToStorage();
+            showToast('ইনভয়েস কপি (Duplicate) তৈরি হয়েছে', 'success');
+            renderInvoicesListTable();
+        }
+
+        function deleteInvoice(invId) {
+            openDeleteModal('আপনি কি এই ইনভয়েসটি পুরোপুরি মুছে ফেলতে চান?', () => {
+                state.invoices = state.invoices.filter(i => i.id !== invId);
+                saveStateToStorage();
+                showToast('ইনভয়েস মুছে ফেলা হয়েছে', 'success');
+                renderInvoicesListTable();
+                renderDashboard();
+            });
+        }
+
+        function downloadPDF() {
+            showToast('PDF প্রসেসিং হচ্ছে...', 'info');
+            const element = document.getElementById('printable-invoice-area');
+            const num = document.getElementById('field-inv-number').value || 'Invoice';
+            
+            const opt = {
+                margin:       0.3,
+                filename:     `${num}.pdf`,
+                image:        { type: 'jpeg', quality: 0.98 },
+                html2canvas:  { scale: 2 },
+                jsPDF:        { unit: 'in', format: 'letter', orientation: 'portrait' }
+            };
+
+            html2pdf().set(opt).from(element).save().then(() => {
+                showToast('PDF ডাউনলোড সফল হয়েছে', 'success');
+            });
+        }
+
+        function changeTemplate(tpl) {
+            state.currentTemplate = tpl;
+            updateLivePreview();
+        }
+
+        function changeAccentColor(cls) {
+            state.currentAccentColor = cls;
+            updateLivePreview();
+        }
+
+        function selectTemplateAndBuild(tpl) {
+            state.currentTemplate = tpl;
+            const selectEl = document.getElementById('builder-template-select');
+            if(selectEl) selectEl.value = tpl;
+            navigateTo('builder');
+        }
+
+        // ================= INVOICES LIST TABLE =================
+        function setInvoiceFilter(status) {
+            state.currentInvoiceFilter = status;
+            document.querySelectorAll('.inv-filter-btn').forEach(btn => {
+                btn.className = 'inv-filter-btn px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300';
+            });
+            event.target.className = 'inv-filter-btn px-3 py-1.5 rounded-lg bg-brand-600 text-white font-medium';
+            renderInvoicesListTable();
+        }
+
+        function renderInvoicesListTable() {
+            const tbody = document.getElementById('invoices-list-table-body');
+            const query = (document.getElementById('invoice-search-input')?.value || '').toLowerCase();
+
+            let list = state.invoices.filter(inv => {
+                const matchStatus = state.currentInvoiceFilter === 'All' || inv.status === state.currentInvoiceFilter;
+                const matchQuery = !query || 
+                    inv.number.toLowerCase().includes(query) || 
+                    (inv.custName && inv.custName.toLowerCase().includes(query));
+                return matchStatus && matchQuery;
+            });
+
+            if (list.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="7" class="text-center p-8 text-slate-400 text-xs">কোনো ইনভয়েস পাওয়া যায়নি।</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = list.map(inv => {
+                const t = computeInvoiceTotals(inv);
+                return `
+                    <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
+                        <td class="p-3.5 pl-5 font-mono text-xs font-semibold text-brand-600 dark:text-brand-400">${inv.number}</td>
+                        <td class="p-3.5 font-medium text-slate-900 dark:text-white">${escapeHTML(inv.custName || 'অনির্দিষ্ট')}</td>
+                        <td class="p-3.5 text-xs text-slate-500">${inv.date}</td>
+                        <td class="p-3.5 text-xs text-slate-500">${inv.dueDate || '—'}</td>
+                        <td class="p-3.5 font-semibold text-slate-900 dark:text-white">${formatMoney(t.grandTotal, inv.currency)}</td>
+                        <td class="p-3.5">${getStatusBadgeHTML(inv.status)}</td>
+                        <td class="p-3.5 text-right pr-5">
+                            <div class="flex justify-end gap-1.5">
+                                <button onclick="editInvoice('${inv.id}')" title="এডিট করুন" class="p-1.5 text-slate-500 hover:text-brand-600 rounded hover:bg-slate-100 dark:hover:bg-slate-700"><i data-lucide="edit-3" class="w-4 h-4"></i></button>
+                                <button onclick="duplicateInvoice('${inv.id}')" title="কপি করুন" class="p-1.5 text-slate-500 hover:text-indigo-600 rounded hover:bg-slate-100 dark:hover:bg-slate-700"><i data-lucide="copy" class="w-4 h-4"></i></button>
+                                <button onclick="deleteInvoice('${inv.id}')" title="মুছে ফেলুন" class="p-1.5 text-slate-500 hover:text-rose-600 rounded hover:bg-slate-100 dark:hover:bg-slate-700"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+            lucide.createIcons();
+        }
+
+        // ================= CUSTOMERS MANAGEMENT =================
+        function populateCustomerSelectDropdown() {
+            const select = document.getElementById('select-existing-customer');
+            if(!select) return;
+            select.innerHTML = `<option value="">-- সেভ করা কাস্টমার সিলেক্ট করুন --</option>` +
+                state.customers.map(c => `<option value="${c.id}">${escapeHTML(c.name)} (${escapeHTML(c.company || 'ব্যক্তিগত')})</option>`).join('');
+        }
+
+        function populateCustomerFields(custId) {
+            const cust = state.customers.find(c => c.id === custId);
+            if(!cust) return;
+            document.getElementById('field-cust-name').value = cust.name;
+            document.getElementById('field-cust-email').value = cust.email || '';
+            document.getElementById('field-cust-phone').value = cust.phone || '';
+            document.getElementById('field-cust-address').value = cust.address || '';
+            updateLivePreview();
+        }
+
+        function renderCustomersTable() {
+            const tbody = document.getElementById('customers-table-body');
+            const query = (document.getElementById('customer-search-input')?.value || '').toLowerCase();
+
+            const list = state.customers.filter(c => !query || c.name.toLowerCase().includes(query) || (c.email && c.email.toLowerCase().includes(query)));
+
+            if(list.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="5" class="text-center p-8 text-slate-400 text-xs">কোনো কাস্টমার যুক্ত করা হয়নি।</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = list.map(c => {
+                let totalInvoiced = 0;
+                state.invoices.filter(i => i.custName === c.name).forEach(i => totalInvoiced += computeInvoiceTotals(i).grandTotal);
+
+                return `
+                    <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
+                        <td class="p-3.5 pl-5 font-semibold text-slate-900 dark:text-white">${escapeHTML(c.name)}</td>
+                        <td class="p-3.5 text-xs text-slate-500">${escapeHTML(c.company || '—')}</td>
+                        <td class="p-3.5 text-xs text-slate-500">${escapeHTML(c.email)}<br>${escapeHTML(c.phone)}</td>
+                        <td class="p-3.5 font-bold text-slate-900 dark:text-white">${formatMoney(totalInvoiced)}</td>
+                        <td class="p-3.5 text-right pr-5">
+                            <button onclick="deleteCustomer('${c.id}')" class="p-1.5 text-slate-400 hover:text-rose-600"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+            lucide.createIcons();
+        }
+
+        function openCustomerModal() {
+            document.getElementById('modal-cust-id').value = '';
+            document.getElementById('modal-cust-name').value = '';
+            document.getElementById('modal-cust-company').value = '';
+            document.getElementById('modal-cust-email').value = '';
+            document.getElementById('modal-cust-phone').value = '';
+            document.getElementById('modal-cust-address').value = '';
+            document.getElementById('modal-customer').classList.remove('hidden');
+        }
+
+        function closeCustomerModal() {
+            document.getElementById('modal-customer').classList.add('hidden');
+        }
+
+        function saveCustomerForm(e) {
+            e.preventDefault();
+            const id = document.getElementById('modal-cust-id').value || ('cust-' + Date.now());
+            const name = document.getElementById('modal-cust-name').value;
+            const company = document.getElementById('modal-cust-company').value;
+            const email = document.getElementById('modal-cust-email').value;
+            const phone = document.getElementById('modal-cust-phone').value;
+            const address = document.getElementById('modal-cust-address').value;
+
+            const existingIndex = state.customers.findIndex(c => c.id === id);
+            const custObj = { id, name, company, email, phone, address };
+
+            if(existingIndex >= 0) state.customers[existingIndex] = custObj;
+            else state.customers.push(custObj);
+
+            saveStateToStorage();
+            closeCustomerModal();
+            populateCustomerSelectDropdown();
+            renderCustomersTable();
+            showToast('কাস্টমার সেভ করা হয়েছে', 'success');
+        }
+
+        function deleteCustomer(id) {
+            openDeleteModal('আপনি কি এই কাস্টমার মুছে ফেলতে চান?', () => {
+                state.customers = state.customers.filter(c => c.id !== id);
+                saveStateToStorage();
+                populateCustomerSelectDropdown();
+                renderCustomersTable();
+                showToast('কাস্টমার মুছে ফেলা হয়েছে', 'success');
+            });
+        }
+
+        // ================= PRODUCTS MANAGEMENT =================
+        function renderProductsTable() {
+            const tbody = document.getElementById('products-table-body');
+            if(state.products.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="5" class="text-center p-8 text-slate-400 text-xs">কোনো পণ্য বা সেবা যুক্ত করা হয়নি।</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = state.products.map(p => `
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
+                    <td class="p-3.5 pl-5 font-semibold text-slate-900 dark:text-white">${escapeHTML(p.name)}</td>
+                    <td class="p-3.5 text-xs text-slate-500">${escapeHTML(p.desc || '—')}</td>
+                    <td class="p-3.5 text-xs text-slate-500">${escapeHTML(p.unit || 'পিস')}</td>
+                    <td class="p-3.5 font-bold text-slate-900 dark:text-white">${formatMoney(p.price)}</td>
+                    <td class="p-3.5 text-right pr-5">
+                        <button onclick="deleteProduct('${p.id}')" class="p-1.5 text-slate-400 hover:text-rose-600"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+                    </td>
+                </tr>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        function openProductModal() {
+            document.getElementById('modal-prod-id').value = '';
+            document.getElementById('modal-prod-name').value = '';
+            document.getElementById('modal-prod-desc').value = '';
+            document.getElementById('modal-prod-price').value = '';
+            document.getElementById('modal-prod-unit').value = 'পিস';
+            document.getElementById('modal-product').classList.remove('hidden');
+        }
+
+        function closeProductModal() {
+            document.getElementById('modal-product').classList.add('hidden');
+        }
+
+        function saveProductForm(e) {
+            e.preventDefault();
+            const id = document.getElementById('modal-prod-id').value || ('prod-' + Date.now());
+            const name = document.getElementById('modal-prod-name').value;
+            const desc = document.getElementById('modal-prod-desc').value;
+            const price = parseFloat(document.getElementById('modal-prod-price').value) || 0;
+            const unit = document.getElementById('modal-prod-unit').value || 'পিস';
+
+            state.products.push({ id, name, desc, price, unit });
+            saveStateToStorage();
+            closeProductModal();
+            renderProductsTable();
+            showToast('পণ্য সেভ করা হয়েছে', 'success');
+        }
+
+        function deleteProduct(id) {
+            openDeleteModal('আপনি কি এই আইটেমটি মুছে ফেলতে চান?', () => {
+                state.products = state.products.filter(p => p.id !== id);
+                saveStateToStorage();
+                renderProductsTable();
+                showToast('পণ্য মুছে ফেলা হয়েছে', 'success');
+            });
+        }
+
+        // ================= PAYMENTS TABLE =================
+        function renderPaymentsTable() {
+            let received = 0, pending = 0, overdue = 0;
+            const tbody = document.getElementById('payments-table-body');
+
+            state.invoices.forEach(inv => {
+                const totals = computeInvoiceTotals(inv);
+                received += totals.paid;
+                if (inv.status === 'Pending') pending += totals.due;
+                if (inv.status === 'Overdue') overdue += totals.due;
+            });
+
+            document.getElementById('payment-total-received').innerText = formatMoney(received);
+            document.getElementById('payment-total-pending').innerText = formatMoney(pending);
+            document.getElementById('payment-total-overdue').innerText = formatMoney(overdue);
+
+            if(state.invoices.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="text-center p-8 text-slate-400 text-xs">কোনো পেমেন্ট রেকর্ড নেই।</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = state.invoices.map(inv => {
+                const totals = computeInvoiceTotals(inv);
+                return `
+                    <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
+                        <td class="p-3.5 pl-5 font-mono text-xs font-semibold text-brand-600 dark:text-brand-400">${inv.number}</td>
+                        <td class="p-3.5 font-medium text-slate-900 dark:text-white">${escapeHTML(inv.custName || '—')}</td>
+                        <td class="p-3.5 text-xs text-slate-500">${inv.date}</td>
+                        <td class="p-3.5 text-xs text-slate-500">${escapeHTML(inv.paymentInfo || 'ক্যাশ / অনলাইন')}</td>
+                        <td class="p-3.5 font-bold text-slate-900 dark:text-white">${formatMoney(totals.paid, inv.currency)}</td>
+                        <td class="p-3.5 text-right pr-5">${getStatusBadgeHTML(inv.status)}</td>
+                    </tr>
+                `;
+            }).join('');
+            lucide.createIcons();
+        }
+
+        // ================= ANALYTICS =================
+        function renderAnalytics() {
+            const ctx = document.getElementById('analyticsStatusChart');
+            if(!ctx) return;
+
+            if(analyticsStatusChartInstance) analyticsStatusChartInstance.destroy();
+
+            let paid = 0, pending = 0, overdue = 0, draft = 0;
+            state.invoices.forEach(i => {
+                if(i.status === 'Paid') paid++;
+                else if(i.status === 'Pending') pending++;
+                else if(i.status === 'Overdue') overdue++;
+                else draft++;
+            });
+
+            analyticsStatusChartInstance = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Paid', 'Pending', 'Overdue', 'Draft'],
+                    datasets: [{
+                        data: [paid, pending, overdue, draft],
+                        backgroundColor: ['#10b981', '#f59e0b', '#ef4444', '#94a3b8']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { position: 'bottom' } }
+                }
+            });
+
+            // Top customers
+            const topDiv = document.getElementById('analytics-top-customers');
+            topDiv.innerHTML = state.customers.slice(0, 3).map((c, idx) => `
+                <div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-100 dark:border-slate-700">
+                    <div class="flex items-center gap-3">
+                        <span class="w-6 h-6 rounded-full bg-brand-100 dark:bg-brand-900 text-brand-700 dark:text-brand-300 font-bold text-xs flex items-center justify-center">${idx + 1}</span>
+                        <div>
+                            <p class="font-bold text-xs text-slate-900 dark:text-white">${escapeHTML(c.name)}</p>
+                            <p class="text-[10px] text-slate-500">${escapeHTML(c.company || 'ব্যক্তিগত')}</p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400">সক্রিয় কাস্টমার</span>
+                </div>
+            `).join('') || '<p class="text-xs text-slate-400">কোনো তথ্য নেই</p>';
+        }
+
+        // ================= SETTINGS & DATA EXPORT =================
+        function populateSettingsFields() {
+            document.getElementById('setting-prefix').value = state.settings.prefix || 'INV-2026-';
+            document.getElementById('setting-tax').value = state.settings.defaultTax || 0;
+            document.getElementById('setting-currency').value = state.settings.currency || 'BDT';
+        }
+
+        function saveAppSettings() {
+            state.settings.prefix = document.getElementById('setting-prefix').value;
+            state.settings.defaultTax = parseFloat(document.getElementById('setting-tax').value) || 0;
+            state.settings.currency = document.getElementById('setting-currency').value;
+            saveStateToStorage();
+            showToast('সেটিংস সংরক্ষণ করা হয়েছে', 'success');
+        }
+
+        function exportDataJSON() {
+            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify({
+                settings: state.settings,
+                invoices: state.invoices,
+                customers: state.customers,
+                products: state.products
+            }));
+            const downloadAnchor = document.createElement('a');
+            downloadAnchor.setAttribute("href", dataStr);
+            downloadAnchor.setAttribute("download", `bangla_invoice_backup_${new Date().toISOString().split('T')[0]}.json`);
+            document.body.appendChild(downloadAnchor);
+            downloadAnchor.click();
+            downloadAnchor.remove();
+            showToast('ডেটা সফলভাবে Export করা হয়েছে', 'success');
+        }
+
+        function importDataJSON(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(evt) {
+                try {
+                    const parsed = JSON.parse(evt.target.result);
+                    if (parsed.invoices) state.invoices = parsed.invoices;
+                    if (parsed.customers) state.customers = parsed.customers;
+                    if (parsed.products) state.products = parsed.products;
+                    if (parsed.settings) state.settings = { ...state.settings, ...parsed.settings };
+                    saveStateToStorage();
+                    renderAllViews();
+                    showToast('ডেটা সফলভাবে Import করা হয়েছে', 'success');
+                } catch(err) {
+                    showToast('ভুল ফাইল ফরম্যাট!', 'error');
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        // ================= UTILITY UI HELPERS =================
+        function getStatusBadgeHTML(status) {
+            if (status === 'Paid') return `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">Paid</span>`;
+            if (status === 'Pending') return `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300">Pending</span>`;
+            if (status === 'Overdue') return `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-rose-100 text-rose-800 dark:bg-rose-950/60 dark:text-rose-300">Overdue</span>`;
+            return `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Draft</span>`;
+        }
+
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const bgClass = type === 'success' ? 'bg-emerald-600 text-white' : type === 'error' ? 'bg-rose-600 text-white' : 'bg-slate-900 text-white';
+            
+            toast.className = `px-4 py-2.5 rounded-xl text-xs font-medium shadow-xl flex items-center gap-2 transform transition duration-200 translate-y-2 ${bgClass}`;
+            toast.innerHTML = `<i data-lucide="${type === 'success' ? 'check-circle' : 'info'}" class="w-4 h-4"></i> ${escapeHTML(message)}`;
+            
+            container.appendChild(toast);
+            lucide.createIcons();
+
+            setTimeout(() => toast.classList.remove('translate-y-2'), 10);
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => toast.remove(), 200);
+            }, 3000);
+        }
+
+        function openDeleteModal(text, onConfirm) {
+            document.getElementById('modal-delete-text').innerText = text;
+            const btn = document.getElementById('modal-delete-confirm-btn');
+            btn.onclick = () => {
+                onConfirm();
+                closeDeleteModal();
+            };
+            document.getElementById('modal-delete').classList.remove('hidden');
+        }
+
+        function closeDeleteModal() {
+            document.getElementById('modal-delete').classList.add('hidden');
+        }
+
+        function toggleDarkMode() {
+            document.documentElement.classList.toggle('dark');
+            const isDark = document.documentElement.classList.contains('dark');
+            state.settings.theme = isDark ? 'dark' : 'light';
+            saveStateToStorage();
+        }
+
+        function toggleMobileSidebar() {
+            const sidebar = document.getElementById('mobile-sidebar');
+            sidebar.classList.toggle('hidden');
+        }
+
+        function toggleCommandPalette() {
+            const palette = document.getElementById('command-palette');
+            palette.classList.toggle('hidden');
+            if(!palette.classList.contains('hidden')) {
+                document.getElementById('cmd-input').focus();
+                filterCommandPalette('');
+            }
+        }
+
+        function initCommandPaletteShortcuts() {
+            document.addEventListener('keydown', (e) => {
+                if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+                    e.preventDefault();
+                    toggleCommandPalette();
+                }
+            });
+        }
+
+        function filterCommandPalette(q) {
+            const results = document.getElementById('cmd-results');
+            const commands = [
+                { name: 'নতুন ইনভয়েস তৈরি করুন', action: () => { createNewInvoice(); toggleCommandPalette(); } },
+                { name: 'ড্যাশবোর্ড', action: () => { navigateTo('dashboard'); toggleCommandPalette(); } },
+                { name: 'সব ইনভয়েসের তালিকা', action: () => { navigateTo('invoices'); toggleCommandPalette(); } },
+                { name: 'কাস্টমার তালিকা', action: () => { navigateTo('customers'); toggleCommandPalette(); } },
+                { name: 'পণ্য ও সেবা', action: () => { navigateTo('products'); toggleCommandPalette(); } },
+                { name: 'অ্যাপ সেটিংস', action: () => { navigateTo('settings'); toggleCommandPalette(); } }
+            ];
+
+            const filtered = commands.filter(c => c.name.toLowerCase().includes(q.toLowerCase()));
+            results.innerHTML = filtered.map((c, i) => `
+                <div onclick="executeCmd(${i})" class="p-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 cursor-pointer flex justify-between items-center text-slate-800 dark:text-slate-200">
+                    <span>${c.name}</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                </div>
+            `).join('');
+            window.cmdList = filtered;
+            lucide.createIcons();
+        }
+
+        function executeCmd(idx) {
+            if(window.cmdList && window.cmdList[idx]) {
+                window.cmdList[idx].action();
+            }
+        }
+
+        function escapeHTML(str) {
+            if(!str) return '';
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+    </script>
+
+    <!-- 
+    ===================================================================
+    PRODUCTION UPGRADE GUIDE (for SaaS Deployment)
+    ===================================================================
+    To scale this Single-File SaaS prototype into a multi-tenant production system:
+    
+    1. Backend Authentication & Database:
+       - Integrate Supabase, Firebase, or Node.js/PostgreSQL for real-time authentication & RBAC.
+       - Store tenant profile, invoice records, and customers in relational PostgreSQL.
+    
+    2. Server-side PDF & Storage:
+       - Use Puppeteer or PDFKit on Node.js server for high-performance server-side PDF generation.
+       - Store business logos & PDF snapshots in AWS S3 or Supabase Storage bucket.
+
+    3. Payments & Gateway Integration:
+       - Connect SSLCommerz / bKash merchant API / Nagad / Stripe for direct automated invoice payments.
+
+    4. Email Dispatching:
+       - Connect SendGrid / Resend API to send automated PDF Invoices via email to clients.
+    ===================================================================
+    -->
+</body>
+</html>
